@@ -11,6 +11,7 @@ import RoomHeader from "./RoomHeader";
 import BackLink from "./BackLink";
 import { Frame } from "./HungWork";
 import { AiStamp } from "./Cartel";
+import Collaborators from "../Collaborators";
 import {
   AI_TAGS,
   aiTagOf,
@@ -139,7 +140,12 @@ const LightProjectDetail = () => {
         ? translate("projectCard.people", { count: project.personCount })
         : project.personCount === 1 && translate("projectCard.solo"),
     ],
-    [translate("light.detail.with"), project.collaborators?.join(", ")],
+    [
+      translate("light.detail.with"),
+      project.collaborators?.length > 0 && (
+        <Collaborators people={project.collaborators} />
+      ),
+    ],
     [translate("light.detail.context"), project.company],
     [
       translate("light.detail.status"),

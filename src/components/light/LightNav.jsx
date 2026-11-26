@@ -13,7 +13,7 @@ const shortName = (name) => {
   return rest.length ? `${first[0]}. ${rest.join(" ")}` : name;
 };
 
-const LANGUAGE_LABELS = { fr: "FR", en: "EN", ja: "日本" };
+const LANGUAGE_LABELS = { fr: "FR", en: "EN", ja: "日本", ko: "한국" };
 
 const LanguageSwitch = () => {
   const { t: translate, i18n } = useTranslation();
@@ -25,7 +25,7 @@ const LanguageSwitch = () => {
       role="group"
       aria-label={translate("light.nav.language")}
     >
-      {["fr", "en", "ja"]
+      {["fr", "en", "ja", "ko"]
         .filter((lng) => SUPPORTED_LANGUAGES.includes(lng))
         .map((lng) => (
           <button

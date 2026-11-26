@@ -10,8 +10,8 @@
   --amber: #e6b450;
 
   --font:
-    "Archivo Variable", "Archivo", "Hiragino Sans", "Noto Sans JP", system-ui,
-    sans-serif;
+    "Archivo Variable", "Archivo", "Hiragino Sans", "Noto Sans JP",
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --gutter: clamp(16px, 4vw, 56px);
   --nav-h: 56px;
@@ -1049,6 +1049,17 @@ a.hung:focus-visible .frame {
 .fact dd {
   font-size: 0.95rem;
   font-variant-numeric: tabular-nums;
+}
+.fact .collaborator-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #c9bccf;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.25s var(--ease);
+}
+.fact .collaborator-link:hover,
+.fact .collaborator-link:focus-visible {
+  text-decoration-color: currentColor;
 }
 .piece-actions {
   display: flex;

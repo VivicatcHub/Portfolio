@@ -1,0 +1,436 @@
+{
+  "announcement": {
+    "message": "2027년 3월 29일부터 2027년 8월 20일까지 6개월간의 인턴십을 찾고 있습니다",
+    "dismiss": "공지 닫기"
+  },
+  "light": {
+    "nav": {
+      "home": "홈",
+      "experiences": "경력",
+      "projects": "프로젝트",
+      "skills": "기술",
+      "contact": "연락처",
+      "devMode": "개발 모드",
+      "exhibition": "회고전",
+      "language": "언어",
+      "label": "메인 내비게이션",
+      "menu": "메뉴"
+    },
+    "home": {
+      "hello": "안녕하세요, 저는",
+      "intro": "열정적인 개발자로서 웹사이트, 비디오 게임, 유용한 소프트웨어를 만들고 있습니다. 아래에서 제 작품을 둘러보시거나, 개발(VS Code) 모드 포트폴리오로 전환할 수 있습니다.",
+      "works": "프로젝트 {{from}}–{{to}}",
+      "statement": "Epitech(2029년 졸업 예정) 학생으로서 웹사이트, 비디오 게임, 유용한 도구를 만들고 있으며, 대부분 AI 없이 작성합니다.",
+      "selected": "주요 프로젝트",
+      "allWorks_other": "모든 프로젝트 ({{count}})",
+      "fullChronology": "전체 연표 보기",
+      "keyTechniques": "주요 기술",
+      "allTechniques": "기술 목록 보기",
+      "keysNote": "숫자는 해당 기술을 사용한 프로젝트 수입니다."
+    },
+    "contact": {
+      "intro": "아래 방법 중 하나로 편하게 연락해 주세요."
+    },
+    "skip": "본문으로 이동",
+    "footer": {
+      "made": "무단 전재 금지"
+    },
+    "welcome": {
+      "title": "인턴십 자리를 찾고 있습니다"
+    },
+    "desk": {
+      "title": "연락 주세요",
+      "all": "모든 연락처"
+    },
+    "cartel": {
+      "cat": "No. {{n}}",
+      "inProgress": "진행 중",
+      "series_other": "{{count}}개 프로젝트 시리즈",
+      "more": "+{{count}}"
+    },
+    "checklist": {
+      "no": "번호",
+      "title": "프로젝트",
+      "year": "연도",
+      "medium": "기법"
+    },
+    "works": {
+      "count_other": "{{count}}개 프로젝트",
+      "intro": "각 프로젝트에는 작품 라벨이 붙어 있습니다: 기간, 기술, 소요 기간, 팀, 그리고 AI 사용 여부.",
+      "rooms": "전시실",
+      "scope": "표시할 프로젝트",
+      "featured": "주목",
+      "all": "전체"
+    },
+    "detail": {
+      "date": "기간",
+      "duration": "소요 기간",
+      "team": "팀",
+      "with": "함께한 사람",
+      "context": "배경",
+      "status": "상태",
+      "studies": "기타 이미지",
+      "studyAlt": "{{name}}, 이미지 {{n}}"
+    },
+    "chronology": {
+      "title": "연표",
+      "today": "오늘",
+      "future": "앞으로",
+      "ends": "종료: {{name}} ({{date}})",
+      "endsPlanned": "종료 예정: {{name}} ({{date}})"
+    },
+    "techniques": {
+      "count_other": "{{count}}개 기술",
+      "intro": "프로젝트에서 사용한 모든 기술과, 각 기술이 사용된 프로젝트 수입니다.",
+      "key": "주요 기술"
+    }
+  },
+  "navBar": {
+    "switchLanguage": "Passer en français",
+    "switchTheme": "테마 전환",
+    "link": {
+      "profile": "프로필",
+      "mail": "메일 보내기",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "setting": "설정"
+    }
+  },
+  "fileFinder": {
+    "global": "vguinet",
+    "tabs": {
+      "home": "home.jsx",
+      "formation": "education.html",
+      "experiences": "experiences.json",
+      "skills": "skills.html",
+      "contact": "contact.js",
+      "project": "projects.css",
+      "notepad": "notepad.md",
+      "close": "탭 닫기"
+    }
+  },
+  "home": {
+    "name": "Valentin GUINET",
+    "xp": "열정적인 개발자",
+    "projects": "내 프로젝트",
+    "contact": "연락처"
+  },
+  "contact": {
+    "title": "연락처",
+    "socials": "소셜",
+    "website": "웹사이트",
+    "email": "이메일",
+    "github": "GitHub",
+    "linkedin": "Linkedin"
+  },
+  "skills": {
+    "title": "내 기술",
+    "categories": {
+      "Programming": "프로그래밍",
+      "Tools": "도구",
+      "AI": "AI",
+      "Systems": "시스템",
+      "Frontend": "프론트엔드",
+      "Backend": "백엔드",
+      "Database": "데이터베이스",
+      "DevOps": "DevOps",
+      "Cloud & DevOps": "Cloud & DevOps",
+      "Deployment": "배포",
+      "Libraries": "라이브러리",
+      "Documentation": "문서",
+      "Debug & Quality": "디버그 & 품질",
+      "Tests": "테스트",
+      "Formats": "포맷",
+      "Application": "애플리케이션",
+      "API": "API",
+      "Concepts": "개념",
+      "Game Engine": "게임 엔진"
+    },
+    "names": {
+      "Without AI": "AI 없이",
+      "With AI": "AI 사용",
+      "Signal handling": "시그널 처리",
+      "Object-Oriented Programming (OOP)": "객체 지향 프로그래밍(OOP)",
+      "Multithreading": "멀티스레딩",
+      "Technical writing": "기술 문서 작성",
+      "Algorithms": "알고리즘",
+      "Mathematics": "수학",
+      "Optimization": "최적화",
+      "Network programming": "네트워크 프로그래밍",
+      "Concurrent programming": "동시성 프로그래밍",
+      "Functional programming": "함수형 프로그래밍",
+      "Raycasting": "레이캐스팅",
+      "Graphics programming": "그래픽스 프로그래밍",
+      "Hash tables": "해시 테이블",
+      "Signal processing": "신호 처리",
+      "CI/CD": "CI/CD",
+      "Functional testing": "기능 테스트",
+      "Unix": "Unix",
+      "Teamwork": "팀워크",
+      "Code reviews": "코드 리뷰",
+      "Mentoring": "멘토링",
+      "Professional communication": "전문적인 커뮤니케이션",
+      "Professional communication with developers": "개발자와의 전문적인 커뮤니케이션",
+      "Professional communication with clients": "고객과의 전문적인 커뮤니케이션",
+      "Deadline management": "마감 관리",
+      "Documentation": "문서 작성",
+      "English": "영어",
+      "Association management": "단체 운영",
+      "Social media management": "SNS 운영",
+      "Simple poster design": "간단한 포스터 제작",
+      "Treasury": "회계",
+      "Secretarial work": "사무",
+      "Administrative management": "행정 관리",
+      "Event organization": "이벤트 기획",
+      "Team management": "팀 관리",
+      "Autonomy": "자율성",
+      "Adaptability": "적응력",
+      "Problem solving": "문제 해결",
+      "Leadership": "리더십",
+      "Cryptography": "암호학"
+    }
+  },
+  "projectCard": {
+    "status": {
+      "done": "완료",
+      "in_progress": "진행 중"
+    },
+    "solo": "개인 프로젝트",
+    "people": "{{count}}명",
+    "with": "함께한 사람:",
+    "durationDay": "{{count}}일",
+    "durationDays": "{{count}}일",
+    "durationWeek": "{{count}}주",
+    "durationWeeks": "{{count}}주",
+    "featured": "주목",
+    "bundleCount": "{{count}}개 프로젝트",
+    "more": "더 보기",
+    "openBundle": "프로젝트 보기",
+    "backToProjects": "프로젝트로 돌아가기",
+    "stack": "기술 스택",
+    "openLink": "프로젝트 열기",
+    "openGithub": "코드 보기",
+    "details": "자세히 보기",
+    "notFound": "프로젝트를 찾을 수 없습니다",
+    "backTo": "{{name}}(으)로 돌아가기"
+  },
+  "experiences": {
+    "title": "경력",
+    "skillsLabel": "습득한 기술:",
+    "categories": {
+      "academic": "학업",
+      "professional": "직무",
+      "associative": "단체 활동"
+    },
+    "items": {
+      "epitech": {
+        "xp": "학생",
+        "description": "Epitech 그랑제콜 프로그램, 2029년 졸업 예정 학생"
+      },
+      "manta": {
+        "company": "Manta (구 Cobra)",
+        "xp": "회원을 거쳐 부회장",
+        "roles": ["회원", "부회장", "회원"],
+        "description": "구 Cobra, 현 Manta 단체에서 회원을 거쳐 부회장을 맡음"
+      },
+      "hod": {
+        "xp": "홍보 담당, Chancelier(공동 회장)를 거쳐 회장",
+        "roles": [
+          "회원",
+          "홍보 담당",
+          "Chancelier(공동 회장)",
+          "회장",
+          "회원"
+        ],
+        "description": "학생 단체 Heaven of Dice에서 홍보 담당, Chancelier(공동 회장)를 거쳐 회장을 맡음"
+      },
+      "bde-lyon": {
+        "xp": "클럽 리더",
+        "description": "Epitech Lyon의 BDE(학생회)에서 클럽 리더를 맡음"
+      },
+      "axiva": {
+        "xp": "인턴",
+        "description": "Epitech 과정의 일환으로 Axiva에서 진행한 2학년 인턴십"
+      }
+    }
+  },
+  "projects": {
+    "categories": {
+      "Epitech": "Epitech",
+      "Personal Project": "개인 프로젝트",
+      "Professional": "실무"
+    },
+    "companies": {
+      "1st Year": "1학년",
+      "2nd Year": "2학년",
+      "1st & 2nd Year": "1·2학년",
+      "3rd Year": "3학년"
+    },
+    "items": {
+      "corewar": {
+        "description": "Corewar 프로젝트를 위한 나만의 챔피언을 만들며 어셈블리를 배우는 것을 목표로 한 프로젝트입니다. 이 챔피언들은 Epitech에서 매년 열리는 Corewar 토너먼트에 출전하는 데 사용됩니다."
+      },
+      "42sh": {
+        "description": "Linux의 기본 Bash 셸을 C로 재현하여, 명령 실행, 리다이렉션, 파이프, 환경 변수와 프로세스 관리 같은 핵심 기능을 구현하고 Unix 셸의 동작을 충실히 재현했습니다."
+      },
+      "piscine-unix-c": {
+        "name": "Unix & C 풀"
+      },
+      "days-de-piscine": {
+        "description": "Bash와 C 언어를 배우는 몇 주간의 집중 입문 부트캠프. strlen이나 strcmp 같은 C 표준 라이브러리의 기본 함수부터 cat이나 grep 같은 더 복잡한 Unix 바이너리까지 다시 구현하며, 저수준 프로그래밍의 탄탄한 기초를 다졌습니다."
+      },
+      "star": {
+        "description": "매개변수로 지정한 크기의 ASCII 별을 터미널에 그리는 짧은 C 연습 과제."
+      },
+      "countisland": {
+        "description": "2D 바다에서 가장 큰 섬을 찾아내는 C 알고리즘 과제. 연결된 육지를 탐색해 면적을 측정합니다."
+      },
+      "myprintf": {
+        "description": "C 언어 printf 함수의 재구현. 주요 서식 지정자(%s, %d, %f, %lld...)를 지원하며 출력 동작을 충실히 재현합니다."
+      },
+      "applied-maths-1": {
+        "name": "응용 수학 I"
+      },
+      "pong-101": {
+        "description": "Pong 게임에 필요한 수학적 계산을 구현한 Python 라이브러리로, 깔끔한 알고리즘 설계에 중점을 두었습니다."
+      },
+      "architect-102": {
+        "description": "수학적 벡터에 회전 등 다양한 변환을 적용하는 Python 프로젝트로, 선형대수를 실습으로 익힙니다."
+      },
+      "neutrinos-104": {
+        "description": "값을 하나씩 입력받아, 현재와 이전 입력으로부터 산술 평균, 조화 평균, 표준 편차를 순차적으로 계산하는 Python 프로그램."
+      },
+      "applied-maths-2": {
+        "name": "응용 수학 II"
+      },
+      "interstonar": {
+        "description": "우주 공간을 이동하는 천체의 운동과 충돌을 시뮬레이션하는 프로젝트로, 물리, 수학, 성능 최적화를 결합했습니다."
+      },
+      "stone-analysis": {
+        "description": "직접 구현한 FFT로 WAV 파일의 주요 주파수를 찾고, 두 번째 채널의 초음파 반송파(22 kHz)에 텍스트 메시지를 숨기는 Python 명령줄 도구. 수학과 신호 처리의 만남입니다."
+      },
+      "organized": {
+        "description": "ADD, DEL, SORT, DISP 같은 명령을 지원하며 구조화된 데이터를 저장하고 다루는, C로 완전히 구현한 유사 SQL 데이터베이스 관리자."
+      },
+      "secured": {
+        "description": "C 언어로 구현한 해시 테이블. 해시 함수와 충돌 처리를 배우고 빠른 키/값 저장소를 구현합니다."
+      },
+      "myhunter": {
+        "description": "그래픽 라이브러리 CSFML을 사용해 고전 아케이드 게임 'Duck Hunt'를 C로 재현했습니다. 스프라이트, 애니메이션, 사격 메커니즘을 구현했습니다."
+      },
+      "myradar": {
+        "description": "최적화에 중점을 둔 비행 및 추락 시뮬레이터. 이동과 충돌 계산을 최적화하여 100대에서 1,000대, 나아가 100,000대의 항공기를 동시에 처리할 수 있게 했습니다."
+      },
+      "myls": {
+        "description": "Linux의 'ls' 명령을 C로 재구현하여, 디렉터리 내용을 나열하고 형식화하는 주요 옵션을 재현했습니다."
+      },
+      "mytop": {
+        "description": "Linux의 'top' 명령을 C로 재구현하여, 프로세스와 시스템 자원 사용량을 실시간으로 보여줍니다."
+      },
+      "mysudo": {
+        "description": "Linux의 'sudo' 명령을 C로 재구현하여, 권한 상승, 권한 확인, 다른 사용자로서의 명령 실행을 처리합니다."
+      },
+      "myworld": {
+        "description": "CSFML 라이브러리를 사용해 C로 만든, 지형 기복이 있는 세계의 3D 시뮬레이션. 넓은 풍경을 부드럽게 렌더링하도록 최적화했습니다."
+      },
+      "a-maze-d": {
+        "description": "가중 그래프에서 최단 경로를 찾는 C 프로젝트로, 미로 형태의 구조에 경로 탐색 알고리즘을 적용합니다."
+      },
+      "robot-factory": {
+        "description": "Epitech의 Corewar용 가상 어셈블리 언어를 Corewar 가상 머신에서 실행 가능한 바이트코드로 변환하는, C로 작성한 컴파일러."
+      },
+      "corewar-vm": {
+        "description": "Epitech의 유명한 Corewar 구현. Robot Factory로 만든 어셈블리 챔피언들이 공유 가상 메모리에 로드되고 해석되어 살아남기 위해 대결합니다."
+      },
+      "wolf3d": {
+        "description": "CSFML을 사용해 C로 전설적인 'Wolfenstein 3D'를 재현했습니다. 레이캐스팅으로 단순한 2D 맵에서 몰입감 있는 유사 3D 세계를 그려냅니다."
+      },
+      "cuddle": {
+        "description": "Python의 pandas 라이브러리를 C로 재구현하여 데이터프레임 조작을 처음부터 다시 만들었습니다. 데이터 과학과 AI로 향하는 첫걸음입니다."
+      },
+      "epytodo": {
+        "description": "첫 풀스택 웹 프로젝트. 자체 백엔드와 데이터베이스를 갖춘 간단한 할 일 앱으로, 웹 개발 전 과정을 경험했습니다."
+      },
+      "piscine-paradigmes": {
+        "name": "패러다임 풀",
+        "description": "C++, Rust, Haskell을 통해 객체 지향과 함수형 등 주요 프로그래밍 패러다임을 배우는 몇 주간의 세미나. 전혀 다른 언어와 사고방식에 적응하는 힘을 길렀습니다."
+      },
+      "myftp": {
+        "description": "RFC 959를 따라 C로 작성한 단일 프로세스 FTP 서버. poll로 여러 클라이언트를 동시에 처리하며, 패시브(PASV)와 액티브(PORT) 데이터 전송, 익명 계정, 기능 테스트용 셸 테스터를 갖추고 있습니다."
+      },
+      "myteams": {
+        "description": "터미널에서 동작하는 Microsoft Teams의 간이 클론. C로 작성한 TCP 서버와 C++로 작성한 명령줄 클라이언트로 구성됩니다. 사용자는 개인 메시지를 보내고, 팀·채널·스레드·답글을 만들고, 팀을 구독하고, 실시간 알림을 받을 수 있으며, 서버가 종료될 때 모든 데이터가 JSON 파일에 저장됩니다."
+      },
+      "codewash": {
+        "description": "완성은 되었지만 설계가 좋지 않은 웹 프로젝트를 이어받아 정리하는 과제. 아키텍처 재설계, 곳곳의 버그 수정, 기능 테스트 추가, CI/CD 파이프라인 구축 등, 말 그대로 코드를 '세탁'하는 작업입니다."
+      },
+      "panoramix": {
+        "description": "C 언어 동시성 프로그래밍 입문 과제. 로마군에게 공격받는 갈리아 마을을 배경으로, 파노라믹스가 마법의 물약을 만드는 모습을 시뮬레이션합니다. 각 마을 주민은 공유 솥에서 물약을 마시는 스레드이며, 솥이 비면 드루이드를 깨워 다시 채우게 합니다. 공유 상태는 뮤텍스로 보호되고, 드루이드는 세마포어로 깨어납니다."
+      },
+      "the-plazza": {
+        "description": "C++20 동시성 프로그래밍 심화 과제로, 피자 가게를 시뮬레이션합니다. 접수처가 셸에서 주문을 읽어 IPC를 통해 주방(자식 프로세스)에 분배합니다. 각 주방은 자체 재료 재고를 가지고 요리사(스레드) 풀을 운영하며, 필요할 때 생성되고 5초 동안 일이 없으면 닫힙니다. 보너스로, Express 서버를 사용하는 React 웹 접수처에서 프로그램을 조작할 수 있습니다."
+      },
+      "zappy": {
+        "description": "공유된 세계에서 작은 부족 운영 게임을 시뮬레이션하는 학년 말 프로젝트. AI가 조종하는 팀들이 돌을 모으고 의식을 치러 레벨을 올립니다. 세 가지 큰 부분으로 구성됩니다: TCP로 GUI 및 AI와 통신하며 세계의 상태를 유지하고, 명령을 계산하고, 플러드를 처리해 동작을 보호하는 C++ 서버. 보기 쉬운 아이소메트릭 2D 뷰와 박진감 있는 3D 뷰를 갖추고, 경기 녹화와 재생도 가능한 raylib GUI. 그리고 자기 팀 플레이어에게 지시를 내리고 인코딩된 메시지로 협력하게 하는 Python 인공지능입니다. 전 학년과 그 가족들 앞에서 발표했습니다."
+      },
+      "soundboardtty": {
+        "description": "ncurses를 사용해 C로 개발한 완전 TTY 사운드보드. 키보드로 조작하는 텍스트 인터페이스에서 MP3·WAV 사운드 클립을 탐색하고 재생할 수 있습니다. 설치 프로그램이 함께 제공되며, 두 가지 방법으로 사용할 수 있습니다:\n- 명령줄 인수를 사용해 터미널에서 바로 사용하는 방법(사운드 추가, 수정, 삭제, 재생).\n- 키보드 단축키를 갖춘 대화형 ncurses 인터페이스를 사용하는 방법."
+      },
+      "dragonflyman": {
+        "description": "주제가 'Bug'였던 첫 게임잼. 그 주말 동안 Unity로 첫 게임을 만들었습니다. 개미와 잠자리가 등장하는 작은 머지 게임입니다.\n규칙은 간단합니다. 각 라운드가 시작될 때 레벨 1 개미 한 마리를 받습니다. 그다음 곤충들을 세 갈래 길에 어떻게 나눌지 정합니다. 최소 한 길, 최대 세 길 모두에 배치할 수 있습니다. 각 길은 다음 중 하나입니다:\n- 함정: 그 길로 보낸 곤충은 레벨이 내려갈 수 있습니다.\n- 전투: 곤충들의 레벨 합이 적보다 낮으면 곤충들이 다쳐서 돌아오고, 그렇지 않으면 적이 동료가 됩니다.\n- 상자: 안에 벌레(bug)가 들어 있습니다. 곤충의 레벨이 높을수록 동료로 만들 확률이 높아집니다.\n\n라운드 사이에는 같은 종류, 같은 레벨의 곤충 두 마리를 합쳐 더 높은 레벨의 강한 곤충을 만들 수 있습니다.\n목표는 최대한 강한 곤충을 키우는 것입니다.\n프로젝트 전체를 한 주말 만에 개발했기 때문에, 비주얼을 다듬기보다는 게임플레이 구현에 집중했습니다."
+      },
+      "portfolio-code": {
+        "description": "이미 알고 계시죠 :P\nVS Code 에디터처럼 꾸민 개발자용 포트폴리오입니다. 각 섹션은 각자의 탭에서 열리는 파일(home.jsx, experiences.json, projects.css...)로 표시되며, 파일 탐색기, CSS 규칙으로 표시되는 프로젝트, Monaco 에디터 기반의 실제로 쓸 수 있는 메모장을 갖추고 있습니다. 프랑스어, 영어, 일본어, 한국어를 지원하며, AI를 전혀 사용하지 않고 만들었습니다."
+      },
+      "portfolio-pro": {
+        "description": "미술관 회고전을 모티브로 한 전문가용 포트폴리오입니다. 각 프로젝트는 작품 설명(기간, 기술, 팀, AI 사용 여부)과 함께 벽에 전시되고, 경력은 연표 위에 배치되며, 기술은 사용된 프로젝트 수와 함께 나열됩니다. 코드 버전과 같은 데이터를 공유하며, AI의 도움을 받아 만들었습니다."
+      },
+      "idepitech": {
+        "description": "브라우저에서 완전히 접근할 수 있는 IDE 개발. Python, C, HTML/CSS/JavaScript로 프로그래밍을 배우고 작은 프로젝트를 만들 수 있도록 설계되었습니다. 코드는 사용자의 기기에서 실행됩니다: Python은 Pyodide로, C는 WebAssembly로 컴파일된 Clang으로 실행됩니다.\n이 플랫폼은 자동 채점되는 연습 문제 학습 과정, 자체 과제와 시각화 도구를 갖춘 가이드 프로젝트, 용어집, XP·레벨·업적을 보여주는 통계 페이지, 캠퍼스 이벤트 일정, 여러 테마를 제공합니다. PostgreSQL 데이터베이스를 사용하는 Go 백엔드가 사용자 프로필과, 레벨업이나 가이드 프로젝트 완료로 해금되는 테마와 아바타를 저장합니다. Manta 협회 회원들이 'Coding-Clubs'를 더 간단하고, 더 효율적이고, 더 협력적으로 운영할 수 있도록 설계되었습니다."
+      },
+      "hod-showcase": {
+        "description": "Heaven of Dice 협회 소개 사이트 개발. 협회의 공개 Google Drive 문서와 Google 캘린더에서 데이터를 자동으로 가져와 정보의 갱신과 공유를 쉽게 합니다. 사이트에는 이사회 조직도, 다가오는 이벤트 일정, 회원이 이용할 수 있는 Epitech XP 목록, Heaven of Dice의 전체 게임 카탈로그, 그리고 Scryfall API에서 카드를 가져온 협회의 '매직: 더 개더링' 커맨더 덱이 실려 있습니다."
+      },
+      "hod-ads": {
+        "description": "Heaven of Dice 협회의 이벤트 포스터 제작 도구입니다. 이사회 구성원이라면 누구나 디자인 소프트웨어를 열지 않고도 포스터를 게시할 수 있습니다. 각 포스터는 HOD 컬렉션의 게임 상자 뚜껑을 본떠, 클럽의 7개 부문(TCG, 보드게임, 워게임, 포커 등)의 색상과 무늬, HOD의 불사조, 그리고 날짜 또는 개최 주기·시간·강의실·참가비를 담은 띠로 구성됩니다.\n양식을 채우고, '박스' 또는 '심플' 스타일, 주간판 또는 특별판, 필요하면 파트너 단체를 고르기만 하면 Instagram(게시물, 정사각형, 스토리), 화면(풀HD, Discord), A4 인쇄(세로·가로, 300dpi)용으로 PNG·JPG·PDF로 내보낼 수 있습니다. 각 단체의 Discord 서버로 가는 QR 코드도 추가할 수 있습니다. 모든 것이 브라우저에서 동작하며, 입력 내용은 다음 방문 때까지 저장됩니다."
+      },
+      "gotoprojects": {
+        "description": "프로젝트 작업 환경 실행을 자동화하는 Linux 도구 개발. 알맞은 디렉터리에서 VS Code를 열고, 필요한 명령을 실행하고, Git과 동기화(git pull)하는 등 반복 작업을 자동화하여 프로젝트 시작을 쉽고 빠르게 만듭니다. 프로젝트는 JSON 파일로 정의하며, 목록으로 보고 대소문자 구분 없이 이름으로 검색할 수 있습니다."
+      },
+      "solo-leveling": {
+        "description": "한국 작품 '나 혼자만 레벨업'의 시각적 세계관에서 영감을 받은 웹사이트 개발. 몰입감 있고 매력적인 인터페이스로 사용자가 운동 목표와 다짐을 관리할 수 있도록 설계했습니다. 이후 디자인을 새롭게 바꿔, 지금은 여러 테마를 고를 수 있습니다."
+      },
+      "easytowerofgod": {
+        "description": "Webtoon에서 '신의 탑'을 더 편하게 읽을 수 있도록 돕는 Chrome·Firefox용 브라우저 확장 프로그램 개발. 작품 위키를 검색할 수 있는 인터페이스를 통합해, 챕터를 읽다가 멈추지 않고도 정보를 찾아볼 수 있습니다. 뷰어 주변 배경을 어둡게 하고, 마지막으로 읽은 챕터를 기억해 한 번의 클릭으로 다시 열 수 있습니다. 제가 처음 만든 브라우저 확장 프로그램으로, 주된 목표는 확장 프로그램 만드는 법을 배우면서 '신의 탑'을 더 편하게 읽는 것이었습니다."
+      },
+      "zfvod": {
+        "description": "ZFVOD 프로젝트의 백오피스 개발과 유지보수 및 발전 참여. ZFVOD는 헬스장의 인터랙티브 키오스크에서 영상 콘텐츠를 배포하고 재생하는 Windows 애플리케이션입니다."
+      },
+      "cv": {
+        "description": "JSON 설정 파일 하나만 바꾸면 수정할 수 있는 HTML 이력서 제작. LAFOLIE \"LORAY\" Evan의 아이디어에서 영감을 받았습니다. 이 ATS 친화적인 이력서는 JSON 설정만 업데이트하면 다양한 지원에 맞게 쉽게 조정할 수 있으며, 각 섹션의 표시 여부를 바꾸고 A4 한 장짜리 PDF로 내보낼 수 있습니다."
+      },
+      "mypgp": {
+        "description": "XOR, AES, RSA, 그리고 두 가지 하이브리드 PGP 방식(RSA + XOR, RSA + AES)으로 메시지를 암호화·복호화하는 명령줄 도구. RSA 키 생성에 필요한 큰 정수 연산까지 모두 C++20으로 처음부터 구현했습니다. 작은 로컬 웹 페이지에서 각 모드를 시험해 볼 수 있으며, 블랙박스 테스터가 Python 참조 구현과 589개 케이스로 비교하고 CI 파이프라인에서 실행됩니다."
+      }
+    }
+  },
+  "devProjects": {
+    "title": "프로젝트",
+    "filter": "필터 (이름, 기술…)",
+    "clear": "필터 지우기",
+    "collapseAll": "모두 접기",
+    "noResults": "'{{query}}'와 일치하는 프로젝트가 없습니다.",
+    "noCapture": "이 프로젝트의 스크린샷이 없습니다.",
+    "openDetail": "열기",
+    "live": "공개 페이지",
+    "ongoing": "진행 중",
+    "meta": "메타데이터",
+    "hint": "마우스를 올리거나 ↑ ↓ 로 이동하고, Enter 로 엽니다.",
+    "captures": "스크린샷",
+    "captureAlt": "{{name}}, 스크린샷 {{n}}",
+    "aiUnknown": "미기재",
+    "scope": "표시할 프로젝트",
+    "featured": "주목",
+    "all": "전체"
+  }
+}

@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import useSkillLabels from "../skillI18n";
+import Collaborators from "../Collaborators";
 import { formatDateRange } from "../dateUtils";
 import {
   AI_TAGS,
@@ -119,7 +120,7 @@ const CssRule = ({ project, full = false, excerpt }) => {
             project.collaborators?.length > 0 ? (
               <Comment>
                 {translate("projectCard.with")}{" "}
-                {project.collaborators.join(", ")}
+                <Collaborators people={project.collaborators} />
               </Comment>
             ) : (
               project.personCount === 1 && (

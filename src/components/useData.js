@@ -1,9 +1,16 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-const mergeItem = (item, tr) => {
+const mergeItem = (item, tr, people) => {
   const override = tr?.projects?.items?.[item.id] || {};
   const merged = { ...item, ...override };
+
+  if (item.collaborators) {
+    merged.collaborators = item.collaborators.map((name) => ({
+      name,
+      github: people[name],
+    }));
+  }
 
   const companyMap = tr?.projects?.companies || {};
   if (item.company && companyMap[item.company] && override.company == null) {
@@ -11,16 +18,16 @@ const mergeItem = (item, tr) => {
   }
 
   if (item.subProjects) {
-    merged.subProjects = item.subProjects.map((sub) => mergeItem(sub, tr));
+    merged.subProjects = item.subProjects.map((sub) => mergeItem(sub, tr, people));
   }
   return merged;
 };
 
-const mergeProjects = (projects = [], tr) =>
+const mergeProjects = (projects = [], tr, people = {}) =>
   projects.map((group) => ({
     ...group,
     category: tr?.projects?.categories?.[group.category] ?? group.category,
-    items: (group.items || []).map((item) => mergeItem(item, tr)),
+    items: (group.items || []).map((item) => mergeItem(item, tr, people)),
   }));
 
 const mergeExperience = (xp, tr) => {
@@ -43,7 +50,7 @@ const mergeExperiences = (experiences = [], tr) =>
 
 const mergeData = (base, tr) => ({
   ...base,
-  projects: mergeProjects(base.projects, tr),
+  projects: mergeProjects(base.projects, tr, base.people),
   experiences: mergeExperiences(base.experiences, tr),
 });
 

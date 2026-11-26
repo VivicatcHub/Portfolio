@@ -45,3 +45,9 @@
 *::-webkit-scrollbar-thumb:active {
   background-color: #6b6b6b;
 }
+
+/* Korean wraps between words, not inside them */
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}

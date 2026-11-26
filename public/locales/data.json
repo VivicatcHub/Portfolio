@@ -36,6 +36,16 @@
     "Algorithms",
     "PHP"
   ],
+  "people": {
+    "LESOBRE Ethan": "https://github.com/Ethanlsbr",
+    "LEROY Léonard": "https://github.com/LeonardLeroy",
+    "LAFOLIE \"LORAY\" Evan": "https://github.com/LORAY-guy",
+    "NGUYEN Charles": "https://github.com/Charles-n1",
+    "DE MUIZON Ferréol": "https://github.com/ferreoljdm",
+    "RISS Pierre": "https://github.com/pierreRISS",
+    "MORAT Léo": "https://github.com/someone3332",
+    "SILVESTRE Edouard": "https://github.com/edouardsilvestre"
+  },
   "projects": [
     {
       "category": "Personal Project",
@@ -50,7 +60,7 @@
           "personCount": 1,
           "link": "/",
           "github": "https://github.com/VivicatcHub/Portfolio",
-          "description": "You already know it :P\nThe developer version of my portfolio, styled like a VS Code editor: every section is a file opened in its own tab (home.jsx, experiences.json, projects.css...), with a file explorer, projects displayed as CSS rules and a working notepad built on the Monaco editor. Available in French, English and Japanese, and written entirely without AI.",
+          "description": "You already know it :P\nThe developer version of my portfolio, styled like a VS Code editor: every section is a file opened in its own tab (home.jsx, experiences.json, projects.css...), with a file explorer, projects displayed as CSS rules and a working notepad built on the Monaco editor. Available in French, English, Japanese and Korean, and written entirely without AI.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -70,7 +80,7 @@
             "/images/portfolio-code3.png",
             "/images/portfolio-code2.png"
           ],
-          "syncedCommit": "ab096257818d536e9c4bc7b8d4cb234d7c277b91"
+          "syncedCommit": "cd8a39d349603b71ea1f98ce4d9fbd579088bd0a"
         },
         {
           "id": "portfolio-pro",
@@ -98,7 +108,7 @@
             "/images/portfolio-pro4.png",
             "/images/portfolio-pro5.png"
           ],
-          "syncedCommit": "ab096257818d536e9c4bc7b8d4cb234d7c277b91"
+          "syncedCommit": "cd8a39d349603b71ea1f98ce4d9fbd579088bd0a"
         },
         {
           "id": "idepitech",
@@ -112,7 +122,7 @@
           "company": "Manta",
           "link": "https://idepitech.vercel.app/",
           "github": "https://github.com/Ethanlsbr/IdEpitech",
-          "description": "Development of an IDE fully accessible from the browser, designed for learning programming and building small projects in Python, C and HTML/CSS/JavaScript. Code runs on the user's machine: Python through Pyodide and C through Clang compiled to WebAssembly.\nThe platform offers a learning track of auto-checked exercises, guided projects with their own statement and visualiser, a glossary, a stats page with XP, levels and achievements, a campus events agenda and several themes. A Go backend with a PostgreSQL database is being added to save users' progress. It was designed to allow members of the Manta association to organize and run the 'Coding-Clubs' in a simpler, more efficient and more collaborative way.",
+          "description": "Development of an IDE fully accessible from the browser, designed for learning programming and building small projects in Python, C and HTML/CSS/JavaScript. Code runs on the user's machine: Python through Pyodide and C through Clang compiled to WebAssembly.\nThe platform offers a learning track of auto-checked exercises, guided projects with their own statement and visualiser, a glossary, a stats page with XP, levels and achievements, a campus events agenda and several themes. A Go backend with a PostgreSQL database saves users' profiles and the themes and avatars they unlock by levelling up and finishing guided projects. It was designed to allow members of the Manta association to organize and run the 'Coding-Clubs' in a simpler, more efficient and more collaborative way.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -149,7 +159,7 @@
             "/images/idepitech8.png",
             "/images/idepitech9.png"
           ],
-          "syncedCommit": "2b74d6f3ff042e3ab1b6c53db4a9e4c95faed5ed"
+          "syncedCommit": "41daea60e8bd0b0dbfb632766b95f398c99772b4"
         },
         {
           "id": "hod-showcase",
@@ -308,7 +318,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/EasyTowerOfGod",
-          "description": "Developed a browser extension for Chrome and Firefox to improve the reading experience of Tower of God on Webtoon by integrating a searchable interface for the series' wiki, allowing readers to access information without interrupting the chapter. It also remembers the last chapter read, so it can be reopened in one click. This was my first browser extension, and the main goal was to learn how to build one while also making it easier for me to read Tower of God.",
+          "description": "Developed a browser extension for Chrome and Firefox to improve the reading experience of Tower of God on Webtoon by integrating a searchable interface for the series' wiki, allowing readers to access information without interrupting the chapter. It also darkens the background around the reader and remembers the last chapter read, so it can be reopened in one click. This was my first browser extension, and the main goal was to learn how to build one while also making it easier for me to read Tower of God.",
           "stack": {
             "Frontend": ["HTML", "CSS", "**JavaScript**"],
             "Systems": ["Bash"],
@@ -321,7 +331,7 @@
             "/images/easytowerofgod2.png",
             "/images/easytowerofgod3.png"
           ],
-          "syncedCommit": "27f8c3cba1356a30c22dc9b35a1184fee390922f"
+          "syncedCommit": "ab4e6f3161e425c7360c87164c3f265d81635b09"
         },
         {
           "id": "dragonflyman",
@@ -332,7 +342,7 @@
           "link": "https://vivicaty.itch.io/dragonflyman",
           "github": "https://github.com/VivicatcHub/DragonFlyMan",
           "personCount": 1,
-          "description": "My first game jam, based on the theme \"Bug.\" During the weekend, I created my first game in Unity: a small merge game featuring ants and dragonflies.\nThe concept is simple: at the start of each round, you receive a level 1 ant. Then, you choose how to split your insects across three different paths, assigning at least one path and up to all three. Each path can be one of the following:\n- Trap: all insects sent down that path are lost.\n- Battle: if the combined level of your insects is lower than the enemy's, you lose them. Otherwise, you defeat the enemy.\n- Chest: contains a bug. If your insect's level is higher than the bug's, you rescue and recruit it. Otherwise, you simply keep your own insect.\n\nBetween rounds, you can merge two insects of the same type to create a stronger version with a higher level.\nYour goal is to survive and make it as far as possible.\nThe entire project was developed in a single weekend, so I focused on implementing the gameplay rather than polishing the visuals.",
+          "description": "My first game jam, based on the theme \"Bug.\" During the weekend, I created my first game in Unity: a small merge game featuring ants and dragonflies.\nThe concept is simple: at the start of each round, you receive a level 1 ant. Then, you choose how to split your insects across three different paths, assigning at least one path and up to all three. Each path can be one of the following:\n- Trap: each insect sent down that path may lose a level.\n- Battle: if the combined level of your insects is lower than the enemy's, they come back wounded. Otherwise, the enemy joins you.\n- Chest: contains a bug. The higher your insects' level, the better your chance of recruiting it.\n\nBetween rounds, you can merge two insects of the same type and level to create a stronger version with a higher level.\nYour goal is to raise the strongest insects possible.\nThe entire project was developed in a single weekend, so I focused on implementing the gameplay rather than polishing the visuals.",
           "stack": {
             "Programming": ["**C#**"],
             "Game Engine": ["**Unity**"],
@@ -347,7 +357,7 @@
             "/images/dragonflyman4.png"
           ],
           "cover": "/images/dragonflyman3.png",
-          "syncedCommit": "28f50fbbd6d24e479d010a9ce43f151b876b3393"
+          "syncedCommit": "00ec5f1a0b9e463ffc21c778849661c9c7b4e19c"
         },
         {
           "id": "cv",
@@ -357,7 +367,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/CV",
-          "description": "Created an HTML resume that can be customized by editing a single JSON configuration file. Inspired by an idea from LAFOLIE \"LORAY\" Evan. This ATS-friendly resume can be easily adapted for different applications by simply updating the JSON configuration.",
+          "description": "Created an HTML resume that can be customized by editing a single JSON configuration file. Inspired by an idea from LAFOLIE \"LORAY\" Evan. This ATS-friendly resume can be easily adapted for different applications by simply updating the JSON configuration, where every section can be shown or hidden, and it exports to a one-page A4 PDF.",
           "stack": {
             "Frontend": ["HTML", "CSS", "**JavaScript**"],
             "Tools": ["Git", "GitHub"],
@@ -366,7 +376,7 @@
           },
           "cover": "/images/cv.png",
           "images": ["/images/cv.png", "/images/cv2.png", "/images/cv3.png"],
-          "syncedCommit": "365a774505d102ad7a02bcfe04fb59fe304c7bb0"
+          "syncedCommit": "cd9eaacaf0ad8ad7f470912c47ef33d36fdb9669"
         }
       ]
     },

@@ -3,7 +3,7 @@ import { initReactI18next } from "react-i18next";
 
 import Backend from "i18next-http-backend";
 
-export const SUPPORTED_LANGUAGES = ["en", "fr", "ja"];
+export const SUPPORTED_LANGUAGES = ["en", "fr", "ja", "ko"];
 const DEFAULT_LANGUAGE = "en";
 const STORAGE_KEY = "i18nextLng";
 
@@ -16,6 +16,9 @@ const ALIASES = {
   french: "fr",
   francais: "fr",
   japanese: "ja",
+  kr: "ko",
+  kor: "ko",
+  korean: "ko",
 };
 
 const normalizeLanguage = (value) => {
@@ -63,6 +66,14 @@ export const setAppLanguage = (language) => {
   stripLanguageParam();
   return i18n.changeLanguage(normalized);
 };
+
+const syncDocumentLanguage = (language) => {
+  if (typeof document !== "undefined" && language) {
+    document.documentElement.lang = language.split("-")[0];
+  }
+};
+
+i18n.on("languageChanged", syncDocumentLanguage);
 
 i18n
   .use(Backend)

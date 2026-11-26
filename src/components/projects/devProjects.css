@@ -515,6 +515,16 @@
   color: var(--tk-comment);
   font-style: italic;
 }
+.tk-comment .collaborator-link {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.tk-comment .collaborator-link:hover,
+.tk-comment .collaborator-link:focus-visible {
+  color: var(--dp-fg);
+  text-decoration-style: solid;
+}
 .tk-punct {
   color: var(--tk-punct);
 }

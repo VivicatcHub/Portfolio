@@ -48,7 +48,7 @@ const NavBar = ({ toggleExplorer, explorerOpen }) => {
   );
 
   const toggleLanguage = () => {
-    const order = ["fr", "en", "ja"];
+    const order = ["fr", "en", "ja", "ko"];
     const currentIndex = order.indexOf(i18n.language);
     const next = order[(currentIndex + 1) % order.length];
     setAppLanguage(next);

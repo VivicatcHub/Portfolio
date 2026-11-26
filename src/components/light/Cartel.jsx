@@ -40,7 +40,9 @@ const Cartel = ({ work, number, as: Title = "h3", className = "" }) => {
   const credit = [
     work.company,
     work.collaborators?.length > 0 &&
-      `${translate("projectCard.with")} ${work.collaborators.join(", ")}`,
+      `${translate("projectCard.with")} ${work.collaborators
+        .map(({ name }) => name)
+        .join(", ")}`,
   ].filter(Boolean);
 
   return (
