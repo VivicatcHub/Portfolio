@@ -1,5 +1,7 @@
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { parseDateParts } from "../dateUtils";
+import { currentRoleIndex } from "../experienceGroups";
 
 const toYear = (str, edge) => {
   const p = parseDateParts(str);
@@ -11,6 +13,35 @@ const toYear = (str, edge) => {
 const now = () => {
   const d = new Date();
   return d.getFullYear() + d.getMonth() / 12 + d.getDate() / 365;
+};
+
+const AxisRoles = ({ segments }) => {
+  const { t: translate } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const current = currentRoleIndex(segments);
+  const shown = open ? segments : [segments[current]];
+
+  return (
+    <span className="axis-meta axis-roles">
+      {shown.map((seg) => (
+        <span key={seg.startDate + seg.title} className="axis-role">
+          {seg.title} · {seg.startDate} – {seg.endDate}
+        </span>
+      ))}
+      {segments.length > 1 && (
+        <button
+          type="button"
+          className="axis-roles-toggle"
+          aria-expanded={open}
+          onClick={() => setOpen((o) => !o)}
+        >
+          {open
+            ? translate("experiences.lessRoles")
+            : translate("experiences.allRoles", { count: segments.length })}
+        </button>
+      )}
+    </span>
+  );
 };
 
 const ChronologyAxis = ({ experiences = [], compact = false }) => {
@@ -101,13 +132,7 @@ const ChronologyAxis = ({ experiences = [], compact = false }) => {
             <span className="axis-label" style={{ "--start": pct(start) }}>
               <strong>{xp.company}</strong>
               {xp.roles?.length ? (
-                <span className="axis-meta axis-roles">
-                  {segments.map((seg, i) => (
-                    <span key={i} className="axis-role">
-                      {seg.title} · {seg.startDate} – {seg.endDate}
-                    </span>
-                  ))}
-                </span>
+                <AxisRoles segments={segments} />
               ) : (
                 <span className="axis-meta">
                   {xp.xp} · {xp.startDate} – {xp.endDate}

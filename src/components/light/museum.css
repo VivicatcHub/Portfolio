@@ -1330,6 +1330,18 @@ a.hung:focus-visible .frame {
 .axis-role + .axis-role::before {
   content: "→ ";
 }
+.axis-roles-toggle {
+  color: var(--violet);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s var(--ease);
+}
+.axis-roles-toggle:hover {
+  text-decoration-color: currentColor;
+}
 .axis-today {
   position: absolute;
   top: 26px;
