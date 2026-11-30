@@ -157,6 +157,8 @@
   "experiences": {
     "title": "Experiences",
     "skillsLabel": "Skills acquired:",
+    "allRoles": "All roles ({{count}})",
+    "lessRoles": "Show less",
     "categories": {
       "academic": "Academic",
       "professional": "Professional",

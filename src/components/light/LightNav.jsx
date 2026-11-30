@@ -1,8 +1,9 @@
 import { NavLink, Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Bars2Icon,
+  ChevronDownIcon,
   CodeBracketIcon,
   XMarkIcon,
 } from "@heroicons/react/24/outline";
@@ -15,19 +16,44 @@ const shortName = (name) => {
 
 const LANGUAGE_LABELS = { fr: "FR", en: "EN", ja: "日本", ko: "한국" };
 
+const LANGUAGES = ["fr", "en", "ja", "ko"].filter((lng) =>
+  SUPPORTED_LANGUAGES.includes(lng),
+);
+
 const LanguageSwitch = () => {
   const { t: translate, i18n } = useTranslation();
   const current = (i18n.language || "en").split("-")[0];
+  const [open, setOpen] = useState(false);
+  const menuRef = useRef(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event) => event.key === "Escape" && setOpen(false);
+    const onClick = (event) =>
+      menuRef.current &&
+      !menuRef.current.contains(event.target) &&
+      setOpen(false);
+    window.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onClick);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onClick);
+    };
+  }, [open]);
+
+  const choose = (lng) => {
+    setAppLanguage(lng);
+    setOpen(false);
+  };
 
   return (
-    <div
-      className="lang"
-      role="group"
-      aria-label={translate("light.nav.language")}
-    >
-      {["fr", "en", "ja", "ko"]
-        .filter((lng) => SUPPORTED_LANGUAGES.includes(lng))
-        .map((lng) => (
+    <>
+      <div
+        className="lang lang--inline"
+        role="group"
+        aria-label={translate("light.nav.language")}
+      >
+        {LANGUAGES.map((lng) => (
           <button
             key={lng}
             type="button"
@@ -39,7 +65,39 @@ const LanguageSwitch = () => {
             {LANGUAGE_LABELS[lng]}
           </button>
         ))}
-    </div>
+      </div>
+
+      <div className="lang-menu" ref={menuRef}>
+        <button
+          type="button"
+          className="lang-menu-btn"
+          aria-haspopup="true"
+          aria-expanded={open}
+          aria-label={translate("light.nav.language")}
+          onClick={() => setOpen((o) => !o)}
+        >
+          <span lang={current}>{LANGUAGE_LABELS[current] || "EN"}</span>
+          <ChevronDownIcon className="lang-menu-chevron" aria-hidden="true" />
+        </button>
+        {open && (
+          <ul className="lang-menu-list">
+            {LANGUAGES.map((lng) => (
+              <li key={lng}>
+                <button
+                  type="button"
+                  lang={lng}
+                  aria-pressed={current === lng}
+                  onClick={() => choose(lng)}
+                  className="lang-btn"
+                >
+                  {LANGUAGE_LABELS[lng]}
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </>
   );
 };
 

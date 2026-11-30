@@ -378,6 +378,53 @@ html:has(.museum)::-webkit-scrollbar-thumb {
   background: var(--violet);
   color: var(--ink);
 }
+.lang-menu {
+  position: relative;
+  display: none;
+}
+.lang-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  color: #d9cbe0;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  box-shadow: inset 0 0 0 1px rgba(244, 240, 245, 0.25);
+  border-radius: 2px;
+}
+.lang-menu-btn:hover,
+.lang-menu-btn[aria-expanded="true"] {
+  color: #fff;
+}
+.lang-menu-chevron {
+  width: 12px;
+  height: 12px;
+  transition: transform 0.2s var(--ease);
+}
+.lang-menu-btn[aria-expanded="true"] .lang-menu-chevron {
+  transform: rotate(180deg);
+}
+.lang-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  min-width: 100%;
+  padding: 4px;
+  background: var(--ink);
+  box-shadow: inset 0 0 0 1px rgba(244, 240, 245, 0.25);
+  border-radius: 2px;
+  animation: drawer 0.2s var(--ease);
+}
+.lang-menu-list .lang-btn {
+  width: 100%;
+  padding: 8px 12px;
+  text-align: left;
+}
 .wayfind-dev {
   display: inline-flex;
   align-items: center;
@@ -452,6 +499,14 @@ html:has(.museum)::-webkit-scrollbar-thumb {
   .wayfind-toggle,
   .wayfind-drawer {
     display: none;
+  }
+}
+@media (max-width: 559px) {
+  .lang--inline {
+    display: none;
+  }
+  .lang-menu {
+    display: block;
   }
 }
 @media (max-width: 479px) {
@@ -1407,6 +1462,23 @@ a.hung:focus-visible .frame {
   color: var(--fg-2);
   font-size: 0.9rem;
   font-variant-numeric: tabular-nums;
+}
+.xp-roles li.is-current .xp-role {
+  color: var(--violet);
+}
+.xp-roles-toggle {
+  margin-top: 4px;
+  padding: 2px 0;
+  color: var(--violet);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s var(--ease);
+}
+.xp-roles-toggle:hover {
+  text-decoration-color: currentColor;
 }
 .xp-period {
   margin-top: 4px;

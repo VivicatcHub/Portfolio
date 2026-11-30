@@ -3,7 +3,44 @@ import Title from "../Title";
 import { SkillIcon } from "../SkillReactIcons";
 import useData from "../useData";
 import useSkillLabels from "../skillI18n";
-import { groupExperiences } from "../experienceGroups";
+import { useState } from "react";
+import { groupExperiences, currentRoleIndex } from "../experienceGroups";
+
+const RoleList = ({ roles }) => {
+  const { t: translate } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const current = currentRoleIndex(roles);
+  const shown = open
+    ? roles.map((role, i) => [role, i])
+    : [[roles[current], current]];
+
+  return (
+    <div className="mt-2 text-sm">
+      <ol className="space-y-0.5">
+        {shown.map(([role, i]) => (
+          <li key={i}>
+            <span className="font-semibold">{role.title}</span>
+            <span className="text-gray-400">
+              {` · ${role.startDate} - ${role.endDate}`}
+            </span>
+          </li>
+        ))}
+      </ol>
+      {roles.length > 1 && (
+        <button
+          type="button"
+          aria-expanded={open}
+          onClick={() => setOpen((o) => !o)}
+          className="mt-1 text-xs text-ayu-purple hover:underline"
+        >
+          {open
+            ? translate("experiences.lessRoles")
+            : translate("experiences.allRoles", { count: roles.length })}
+        </button>
+      )}
+    </div>
+  );
+};
 
 const flattenSkills = (skills) => [
   ...new Set(
@@ -42,18 +79,7 @@ const Experiences = () => {
                     <time className="text-xs tracking-wide uppercase text-gray-400">
                       {xp.startDate} - {xp.endDate}
                     </time>
-                    {xp.roles?.length > 0 && (
-                      <ol className="mt-2 text-sm space-y-0.5">
-                        {xp.roles.map((role, i) => (
-                          <li key={i}>
-                            <span className="font-semibold">{role.title}</span>
-                            <span className="text-gray-400">
-                              {` · ${role.startDate} - ${role.endDate}`}
-                            </span>
-                          </li>
-                        ))}
-                      </ol>
-                    )}
+                    {xp.roles?.length > 0 && <RoleList roles={xp.roles} />}
                     <p className="mt-3 whitespace-pre-wrap">{xp.description}</p>
                     {xp.skills && (
                       <div className="mt-4">

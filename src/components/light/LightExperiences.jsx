@@ -1,15 +1,53 @@
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import useData from "./useData";
 import useSkillLabels from "../skillI18n";
 import { parseDateParts, sortValue } from "../dateUtils";
 import RoomHeader from "./RoomHeader";
 import ChronologyAxis from "./ChronologyAxis";
+import { currentRoleIndex } from "../experienceGroups";
 
 const flattenSkills = (skills = {}) => [
   ...new Set(
     Object.values(skills).flatMap((group) => Object.values(group).flat()),
   ),
 ];
+
+const XpRoles = ({ roles }) => {
+  const { t: translate } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const current = currentRoleIndex(roles);
+  const shown = open
+    ? roles.map((role, i) => [role, i])
+    : [[roles[current], current]];
+
+  return (
+    <>
+      <ol className="xp-roles">
+        {shown.map(([role, i]) => (
+          <li key={i} className={open && i === current ? "is-current" : ""}>
+            <span className="xp-role">{role.title}</span>
+            <span className="xp-role-dates">
+              {role.startDate} – {role.endDate}
+            </span>
+          </li>
+        ))}
+      </ol>
+      {roles.length > 1 && (
+        <button
+          type="button"
+          className="xp-roles-toggle"
+          aria-expanded={open}
+          onClick={() => setOpen((o) => !o)}
+        >
+          {open
+            ? translate("experiences.lessRoles")
+            : translate("experiences.allRoles", { count: roles.length })}
+        </button>
+      )}
+    </>
+  );
+};
 
 const yearOf = (str) => parseDateParts(str)?.y ?? null;
 
@@ -58,16 +96,7 @@ const LightExperiences = () => {
                     <article key={xp.id || xp.company} className="xp">
                       <h2 className="xp-org">{xp.company}</h2>
                       {xp.roles?.length ? (
-                        <ol className="xp-roles">
-                          {xp.roles.map((role, i) => (
-                            <li key={i}>
-                              <span className="xp-role">{role.title}</span>
-                              <span className="xp-role-dates">
-                                {role.startDate} – {role.endDate}
-                              </span>
-                            </li>
-                          ))}
-                        </ol>
+                        <XpRoles roles={xp.roles} />
                       ) : (
                         <p className="xp-role">{xp.xp}</p>
                       )}

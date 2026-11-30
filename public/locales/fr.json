@@ -221,6 +221,8 @@
   "experiences": {
     "title": "Expériences",
     "skillsLabel": "Compétences acquises :",
+    "allRoles": "Tous les rôles ({{count}})",
+    "lessRoles": "Réduire",
     "categories": {
       "academic": "Académique",
       "professional": "Professionnel",

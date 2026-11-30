@@ -217,6 +217,8 @@
   "experiences": {
     "title": "경력",
     "skillsLabel": "습득한 기술:",
+    "allRoles": "모든 역할 ({{count}})",
+    "lessRoles": "접기",
     "categories": {
       "academic": "학업",
       "professional": "직무",
@@ -235,13 +237,7 @@
       },
       "hod": {
         "xp": "홍보 담당, Chancelier(공동 회장)를 거쳐 회장",
-        "roles": [
-          "회원",
-          "홍보 담당",
-          "Chancelier(공동 회장)",
-          "회장",
-          "회원"
-        ],
+        "roles": ["회원", "홍보 담당", "Chancelier(공동 회장)", "회장", "회원"],
         "description": "학생 단체 Heaven of Dice에서 홍보 담당, Chancelier(공동 회장)를 거쳐 회장을 맡음"
       },
       "bde-lyon": {

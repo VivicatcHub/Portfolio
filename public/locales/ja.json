@@ -217,6 +217,8 @@
   "experiences": {
     "title": "経験",
     "skillsLabel": "習得したスキル：",
+    "allRoles": "すべての役職（{{count}}）",
+    "lessRoles": "閉じる",
     "categories": {
       "academic": "学業",
       "professional": "職務",
