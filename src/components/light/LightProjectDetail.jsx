@@ -7,10 +7,9 @@ import useSkillLabels from "../skillI18n";
 import { SkillIcon, hasSkillIcon } from "../SkillReactIcons";
 import { formatDateRange } from "../dateUtils";
 import { findProject } from "../projectLookup";
-import RoomHeader from "./RoomHeader";
+import Sheet, { SheetHead, Section, SpecTable } from "./Sheet";
 import BackLink from "./BackLink";
-import { Frame } from "./HungWork";
-import { AiStamp } from "./Cartel";
+import { AiStamp } from "./Works";
 import Collaborators from "../Collaborators";
 import {
   AI_TAGS,
@@ -19,7 +18,7 @@ import {
   durationKey,
   durationOf,
   stackOf,
-} from "./museum";
+} from "./sheetData";
 
 const GithubMark = () => (
   <svg
@@ -71,15 +70,15 @@ const Medium = ({ project }) => {
     });
 
   return (
-    <dl className="medium">
+    <dl className="ds-stack">
       {Object.entries(byCategory).map(([category, skills]) => (
-        <div key={category} className="medium-group">
+        <div key={category} className="ds-stack-row">
           <dt>{labels.category(category)}</dt>
           <dd>
             {skills.map((skill) => (
               <span
                 key={skill.name}
-                className={`medium-item ${skill.important ? "is-key" : ""}`}
+                className={`ds-chip ${skill.important ? "is-key" : ""}`}
               >
                 {hasSkillIcon(skill.name) && (
                   <SkillIcon name={skill.name} size={15} />
@@ -101,19 +100,23 @@ const LightProjectDetail = () => {
   const found = data ? findProject(data.projects || [], projectId) : null;
   useDocumentMeta(found?.project, translate("home.name"));
 
-  if (!data) return <div className="room room--white room--page" />;
+  if (!data) return <div className="ds-page" />;
 
   if (!found) {
     return (
-      <div className="room room--white room--page">
-        <div className="room-inner">
-          <BackLink
-            to="/pro/projects"
-            label={translate("projectCard.backToProjects")}
+      <Sheet
+        head={
+          <SheetHead
+            back={
+              <BackLink
+                to="/pro/projects"
+                label={translate("projectCard.backToProjects")}
+              />
+            }
+            title={translate("projectCard.notFound")}
           />
-          <RoomHeader title={translate("projectCard.notFound")} />
-        </div>
-      </div>
+        }
+      />
     );
   }
 
@@ -124,6 +127,7 @@ const LightProjectDetail = () => {
   const studies = images.filter((src) => src !== main);
   const duration = durationOf(project);
   const dates = formatDateRange(project.dateBegin, project.dateEnd);
+  const aiTag = aiTagOf(project);
 
   const facts = [
     [translate("light.detail.date"), dates],
@@ -151,67 +155,83 @@ const LightProjectDetail = () => {
       translate("light.detail.status"),
       project.status && translate(`projectCard.status.${project.status}`),
     ],
-  ].filter(([, value]) => value);
+    [translate("light.checklist.ai"), aiTag && <AiStamp tag={aiTag} />],
+  ];
+
+  const sections = [
+    { id: "caracteristiques", title: translate("light.detail.specs") },
+    project.description && {
+      id: "description",
+      title: translate("light.detail.description"),
+    },
+    project.stack && { id: "technos", title: translate("projectCard.stack") },
+    studies.length > 0 && {
+      id: "captures",
+      title: translate("light.detail.studies"),
+    },
+  ].filter(Boolean);
+  const n = (id) => sections.findIndex((s) => s.id === id) + 1;
 
   return (
-    <article className="room room--white room--page">
-      <div className="room-inner">
-        <BackLink
-          to={bundle ? `/pro/projects/${bundle.id}` : "/pro/projects"}
-          label={
-            bundle
-              ? translate("projectCard.backTo", { name: bundle.name })
-              : translate("projectCard.backToProjects")
+    <Sheet
+      as="article"
+      sections={sections}
+      head={
+        <SheetHead
+          back={
+            <BackLink
+              to={bundle ? `/pro/projects/${bundle.id}` : "/pro/projects"}
+              label={
+                bundle
+                  ? translate("projectCard.backTo", { name: bundle.name })
+                  : translate("projectCard.backToProjects")
+              }
+            />
           }
-          />
-        <RoomHeader
           title={project.name}
-          name
-          meta={number && translate("light.cartel.cat", { n: number })}
+          meta={[
+            number && translate("light.cartel.ref", { n: number }),
+            bundle?.name,
+          ]
+            .filter(Boolean)
+            .join(" · ")}
         />
-
-        <div className={`piece ${main || project.icon ? "" : "piece--text"}`}>
+      }
+    >
+      <Section
+        id="caracteristiques"
+        n={n("caracteristiques")}
+        title={translate("light.detail.specs")}
+      >
+        <div
+          className={`ds-piece ${main || project.icon ? "" : "ds-piece--text"}`}
+        >
           {main ? (
             <a
               href={main}
               target="_blank"
               rel="noreferrer"
-              className="piece-frame hung"
+              className="ds-piece-img"
             >
-              <span className="hung-light" aria-hidden="true" />
-              <Frame src={main} alt={project.name} eager />
+              <img src={main} alt={project.name} />
             </a>
           ) : (
             project.icon && (
-              <div className="piece-frame piece-object">
-                <Frame
-                  src={project.icon}
-                  alt={project.name}
-                  className="frame--object"
-                  eager
-                />
-              </div>
+              <span className="ds-piece-img ds-piece-img--icon">
+                <img src={project.icon} alt={project.name} />
+              </span>
             )
           )}
-
-          <aside className="cartel cartel--full">
-            <dl className="facts">
-              {facts.map(([label, value]) => (
-                <div key={label} className="fact">
-                  <dt>{label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
-            </dl>
-            <AiStamp tag={aiTagOf(project)} />
+          <div className="ds-piece-side">
+            <SpecTable rows={facts} />
             {(project.link || project.github) && (
-              <div className="piece-actions">
+              <div className="ds-actions">
                 {project.link && (
                   <a
                     href={project.link}
                     target="_blank"
                     rel="noreferrer"
-                    className="btn btn--ink"
+                    className="ds-btn ds-btn--primary"
                   >
                     {translate("projectCard.openLink")}
                     <ArrowUpRightIcon className="btn-icon" aria-hidden="true" />
@@ -222,7 +242,7 @@ const LightProjectDetail = () => {
                     href={project.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="btn btn--line"
+                    className="ds-btn"
                   >
                     <GithubMark />
                     {translate("projectCard.openGithub")}
@@ -230,52 +250,65 @@ const LightProjectDetail = () => {
                 )}
               </div>
             )}
-          </aside>
+          </div>
         </div>
+      </Section>
 
-        <div className="piece-body">
-          {project.description && (
-            <p className="wall-text">{project.description}</p>
-          )}
-          {project.stack && (
-            <section className="piece-medium">
-              <h2 className="section-title">
-                {translate("projectCard.stack")}
-              </h2>
-              <Medium project={project} />
-            </section>
-          )}
-        </div>
+      {project.description && (
+        <Section
+          id="description"
+          n={n("description")}
+          title={translate("light.detail.description")}
+        >
+          <p className="ds-prose">{project.description}</p>
+        </Section>
+      )}
 
-        {studies.length > 0 && (
-          <section className="studies">
-            <h2 className="section-title">
-              {translate("light.detail.studies")}
-            </h2>
-            <div className="studies-grid">
-              {studies.map((src, i) => (
-                <a
-                  key={src}
-                  href={src}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hung study"
-                >
-                  <span className="hung-light" aria-hidden="true" />
-                  <Frame
-                    src={src}
-                    alt={translate("light.detail.studyAlt", {
-                      name: project.name,
-                      n: i + 2,
-                    })}
-                  />
-                </a>
-              ))}
-            </div>
-          </section>
-        )}
-      </div>
-    </article>
+      {project.stack && (
+        <Section
+          id="technos"
+          n={n("technos")}
+          title={translate("projectCard.stack")}
+        >
+          <Medium project={project} />
+        </Section>
+      )}
+
+      {studies.length > 0 && (
+        <Section
+          id="captures"
+          n={n("captures")}
+          title={translate("light.detail.studies")}
+        >
+          <div className="ds-shots">
+            {studies.map((src, i) => (
+              <a
+                key={src}
+                href={src}
+                target="_blank"
+                rel="noreferrer"
+                className="ds-shot"
+              >
+                <img
+                  src={src}
+                  loading="lazy"
+                  alt={translate("light.detail.studyAlt", {
+                    name: project.name,
+                    n: i + 2,
+                  })}
+                />
+                <span className="ds-shot-cap">
+                  {translate("light.detail.studyAlt", {
+                    name: project.name,
+                    n: i + 2,
+                  })}
+                </span>
+              </a>
+            ))}
+          </div>
+        </Section>
+      )}
+    </Sheet>
   );
 };
 

@@ -11,25 +11,25 @@
       "skills": "기술",
       "contact": "연락처",
       "devMode": "개발 모드",
-      "exhibition": "회고전",
       "language": "언어",
       "label": "메인 내비게이션",
       "menu": "메뉴"
     },
     "home": {
-      "hello": "안녕하세요, 저는",
-      "intro": "열정적인 개발자로서 웹사이트, 비디오 게임, 유용한 소프트웨어를 만들고 있습니다. 아래에서 제 작품을 둘러보시거나, 개발(VS Code) 모드 포트폴리오로 전환할 수 있습니다.",
-      "works": "프로젝트 {{from}}–{{to}}",
       "statement": "Epitech(2029년 졸업 예정) 학생으로서 웹사이트, 비디오 게임, 유용한 도구를 만들고 있으며, 대부분 AI 없이 작성합니다.",
       "selected": "주요 프로젝트",
       "allWorks_other": "모든 프로젝트 ({{count}})",
       "fullChronology": "전체 연표 보기",
       "keyTechniques": "주요 기술",
-      "allTechniques": "기술 목록 보기",
-      "keysNote": "숫자는 해당 기술을 사용한 프로젝트 수입니다."
+      "allTechniques": "모든 기술",
+      "keysNote": "숫자는 해당 기술을 사용한 프로젝트 수입니다.",
+      "overview": "개요",
+      "projectsCount_other": "공개 프로젝트 {{count}}개 ({{from}}–{{to}})",
+      "highlights": "주요 사항"
     },
     "contact": {
-      "intro": "아래 방법 중 하나로 편하게 연락해 주세요."
+      "intro": "아래 방법 중 하나로 편하게 연락해 주세요.",
+      "write": "이메일 보내기"
     },
     "skip": "본문으로 이동",
     "footer": {
@@ -43,24 +43,28 @@
       "all": "모든 연락처"
     },
     "cartel": {
-      "cat": "No. {{n}}",
       "inProgress": "진행 중",
       "series_other": "{{count}}개 프로젝트 시리즈",
-      "more": "+{{count}}"
+      "more": "+{{count}}",
+      "ref": "No. {{n}}"
     },
     "checklist": {
       "no": "번호",
       "title": "프로젝트",
       "year": "연도",
-      "medium": "기법"
+      "stack": "기술",
+      "team": "팀",
+      "ai": "AI"
     },
     "works": {
       "count_other": "{{count}}개 프로젝트",
-      "intro": "각 프로젝트에는 작품 라벨이 붙어 있습니다: 기간, 기술, 소요 기간, 팀, 그리고 AI 사용 여부.",
-      "rooms": "전시실",
+      "intro": "스크린샷이 있는 프로젝트는 그림으로, 나머지는 표로 정리했습니다. 각각 기간, 기술, 팀, AI 사용 여부를 적었습니다.",
       "scope": "표시할 프로젝트",
       "featured": "주목",
-      "all": "전체"
+      "all": "전체",
+      "categories": "카테고리",
+      "figures": "그림",
+      "list": "기타 프로젝트"
     },
     "detail": {
       "date": "기간",
@@ -69,8 +73,10 @@
       "with": "함께한 사람",
       "context": "배경",
       "status": "상태",
-      "studies": "기타 이미지",
-      "studyAlt": "{{name}}, 이미지 {{n}}"
+      "studies": "스크린샷",
+      "studyAlt": "{{name}}, 이미지 {{n}}",
+      "specs": "사양",
+      "description": "설명"
     },
     "chronology": {
       "title": "연표",
@@ -83,6 +89,20 @@
       "count_other": "{{count}}개 기술",
       "intro": "프로젝트에서 사용한 모든 기술과, 각 기술이 사용된 프로젝트 수입니다.",
       "key": "주요 기술"
+    },
+    "toc": "목차",
+    "sections": "이 페이지의 섹션",
+    "availability": {
+      "title": "가능 기간",
+      "status": "상태",
+      "looking": "희망",
+      "school": "학력",
+      "email": "이메일",
+      "start": "시작",
+      "end": "종료"
+    },
+    "experiences": {
+      "timeline": "연표"
     }
   },
   "navBar": {

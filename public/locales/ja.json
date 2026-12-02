@@ -11,25 +11,25 @@
       "skills": "スキル",
       "contact": "お問い合わせ",
       "devMode": "開発モード",
-      "exhibition": "回顧展",
       "language": "言語",
       "label": "メインナビゲーション",
       "menu": "メニュー"
     },
     "home": {
-      "hello": "こんにちは、私は",
-      "intro": "情熱的な開発者として、ウェブサイト、ビデオゲーム、便利なソフトウェアを制作しています。以下で私の作品をご覧いただくか、開発（VS Code）モードのポートフォリオに切り替えられます。",
-      "works": "プロジェクト {{from}}–{{to}}",
       "statement": "Epitech（2029年卒業予定）の学生として、ウェブサイト、ビデオゲーム、便利なツールを制作しています。その多くはAIを使わずに書いています。",
       "selected": "主なプロジェクト",
       "allWorks_other": "すべてのプロジェクト（{{count}}）",
       "fullChronology": "年表をすべて見る",
       "keyTechniques": "主要な技術",
-      "allTechniques": "技術一覧を見る",
-      "keysNote": "数字はその技術を使用したプロジェクト数です。"
+      "allTechniques": "すべての技術",
+      "keysNote": "数字はその技術を使用したプロジェクト数です。",
+      "overview": "概要",
+      "projectsCount_other": "公開プロジェクト{{count}}件（{{from}}–{{to}}）",
+      "highlights": "主なポイント"
     },
     "contact": {
-      "intro": "以下のいずれかの方法でお気軽にご連絡ください。"
+      "intro": "以下のいずれかの方法でお気軽にご連絡ください。",
+      "write": "メールを送る"
     },
     "skip": "本文へ移動",
     "footer": {
@@ -43,24 +43,28 @@
       "all": "すべての連絡先"
     },
     "cartel": {
-      "cat": "No. {{n}}",
       "inProgress": "進行中",
       "series_other": "{{count}}件のプロジェクトのシリーズ",
-      "more": "+{{count}}"
+      "more": "+{{count}}",
+      "ref": "No. {{n}}"
     },
     "checklist": {
       "no": "番号",
       "title": "プロジェクト",
       "year": "年",
-      "medium": "技法"
+      "stack": "技術",
+      "team": "チーム",
+      "ai": "AI"
     },
     "works": {
       "count_other": "{{count}}件のプロジェクト",
-      "intro": "各プロジェクトには作品ラベルを添えています：期間、技術、所要期間、チーム、そしてAIの使用有無。",
-      "rooms": "展示室",
+      "intro": "スクリーンショットのあるプロジェクトは図として、その他は表で掲載しています。それぞれ期間、技術、チーム、AIの使用有無を記載しています。",
       "scope": "表示するプロジェクト",
       "featured": "注目",
-      "all": "すべて"
+      "all": "すべて",
+      "categories": "カテゴリー",
+      "figures": "図",
+      "list": "その他のプロジェクト"
     },
     "detail": {
       "date": "期間",
@@ -69,8 +73,10 @@
       "with": "共同制作",
       "context": "背景",
       "status": "状態",
-      "studies": "その他の画像",
-      "studyAlt": "{{name}}、画像{{n}}"
+      "studies": "スクリーンショット",
+      "studyAlt": "{{name}}、画像{{n}}",
+      "specs": "仕様",
+      "description": "説明"
     },
     "chronology": {
       "title": "年表",
@@ -83,6 +89,20 @@
       "count_other": "{{count}}の技術",
       "intro": "プロジェクトで使用したすべての技術と、それぞれが使われたプロジェクト数です。",
       "key": "主要スキル"
+    },
+    "toc": "目次",
+    "sections": "このページのセクション",
+    "availability": {
+      "title": "受け入れ時期",
+      "status": "状況",
+      "looking": "希望",
+      "school": "学歴",
+      "email": "メール",
+      "start": "開始",
+      "end": "終了"
+    },
+    "experiences": {
+      "timeline": "年表"
     }
   },
   "navBar": {

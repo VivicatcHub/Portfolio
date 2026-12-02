@@ -11,26 +11,27 @@
       "skills": "Compétences",
       "contact": "Contact",
       "devMode": "Mode dev",
-      "exhibition": "Rétrospective",
       "language": "Langue",
       "label": "Navigation principale",
       "menu": "Menu"
     },
     "home": {
-      "hello": "Bonjour, je suis",
-      "intro": "Développeur passionné, je crée des sites web, des jeux vidéos et des logiciels utiles. Découvrez mon travail ci-dessous, ou revenez au portfolio en mode dev (VS Code) à tout moment.",
-      "works": "Projets {{from}}–{{to}}",
       "statement": "Étudiant à Epitech (promo 2029), je conçois des sites, des jeux vidéo et des outils utiles, la plupart écrits sans IA.",
-      "selected": "Projets choisies",
-      "allWorks_one": "Toutes les Projets ({{count}})",
-      "allWorks_other": "Toutes les Projets ({{count}})",
+      "selected": "Projets choisis",
+      "allWorks_one": "Tous les projets ({{count}})",
+      "allWorks_other": "Tous les projets ({{count}})",
       "fullChronology": "Toute la chronologie",
       "keyTechniques": "Technos clés",
-      "allTechniques": "Index complet des technos",
-      "keysNote": "Le chiffre indique le nombre de projets qui utilisent la techno."
+      "allTechniques": "Toutes les technos",
+      "keysNote": "Le chiffre indique le nombre de projets qui utilisent la techno.",
+      "overview": "Aperçu",
+      "projectsCount_one": "{{count}} projet publié, {{from}}–{{to}}",
+      "projectsCount_other": "{{count}} projets publiés, {{from}}–{{to}}",
+      "highlights": "Points clés"
     },
     "contact": {
-      "intro": "N'hésitez pas à me contacter via l'un des moyens ci-dessous."
+      "intro": "N'hésitez pas à me contacter via l'un des moyens ci-dessous.",
+      "write": "Écrire un email"
     },
     "skip": "Aller au contenu",
     "footer": {
@@ -44,26 +45,30 @@
       "all": "Tous les moyens de contact"
     },
     "cartel": {
-      "cat": "Cat. {{n}}",
       "inProgress": "en cours",
       "series_one": "Série de {{count}} projet",
-      "series_other": "Série de {{count}} Projets",
-      "more": "+{{count}}"
+      "series_other": "Série de {{count}} projets",
+      "more": "+{{count}}",
+      "ref": "Réf. {{n}}"
     },
     "checklist": {
-      "no": "N°",
+      "no": "Réf.",
       "title": "Projet",
       "year": "Année",
-      "medium": "Médium"
+      "stack": "Technos",
+      "team": "Équipe",
+      "ai": "IA"
     },
     "works": {
       "count_one": "{{count}} projet",
-      "count_other": "{{count}} Projets",
-      "intro": "Chaque projet est accroché avec son cartel : dates, technos, durée, équipe, et s'il a été réalisé avec ou sans IA.",
-      "rooms": "Salles",
+      "count_other": "{{count}} projets",
+      "intro": "Les projets avec capture apparaissent en figures, les autres en tableau. Pour chacun : dates, technos, équipe, et s'il a été fait avec ou sans IA.",
       "scope": "Projets affichés",
       "featured": "Phares",
-      "all": "Tous"
+      "all": "Tous",
+      "categories": "Catégories",
+      "figures": "Figures",
+      "list": "Autres projets"
     },
     "detail": {
       "date": "Dates",
@@ -72,8 +77,10 @@
       "with": "Avec",
       "context": "Contexte",
       "status": "Statut",
-      "studies": "Autres vues",
-      "studyAlt": "{{name}}, vue {{n}}"
+      "studies": "Captures",
+      "studyAlt": "{{name}}, vue {{n}}",
+      "specs": "Caractéristiques",
+      "description": "Description"
     },
     "chronology": {
       "title": "Chronologie",
@@ -87,6 +94,20 @@
       "count_other": "{{count}} technos",
       "intro": "Tout ce que j'ai utilisé dans mes projets, avec le nombre de projets où chaque technique apparaît.",
       "key": "Technique clé"
+    },
+    "toc": "Sommaire",
+    "sections": "Sections de la page",
+    "availability": {
+      "title": "Disponibilité",
+      "status": "Statut",
+      "looking": "Recherche",
+      "school": "Formation",
+      "email": "Email",
+      "start": "Début",
+      "end": "Fin"
+    },
+    "experiences": {
+      "timeline": "Chronologie"
     }
   },
   "navBar": {

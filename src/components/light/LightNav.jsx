@@ -121,30 +121,28 @@ const LightNav = () => {
   ];
 
   const linkClass = ({ isActive }) =>
-    "wayfind-link" + (isActive ? " is-active" : "");
+    "ds-bar-link" + (isActive ? " is-active" : "");
 
   return (
-    <header className="wayfind">
-      <nav className="wayfind-inner" aria-label={translate("light.nav.label")}>
+    <header className="ds-bar">
+      <nav className="ds-bar-inner" aria-label={translate("light.nav.label")}>
         <NavLink
           to=""
           end
           onClick={() => setOpen(false)}
-          className="wayfind-mark"
+          className="ds-bar-mark"
           aria-label={`${translate("home.name")}, ${translate("light.nav.home")}`}
         >
-          <span className="wayfind-name">
-            <span className="wayfind-name-full">{translate("home.name")}</span>
-            <span className="wayfind-name-short" aria-hidden="true">
+          <span className="ds-bar-name">
+            <span className="ds-bar-name-full">{translate("home.name")}</span>
+            <span className="ds-bar-name-short" aria-hidden="true">
               {shortName(translate("home.name"))}
             </span>
           </span>
-          <span className="wayfind-show">
-            {translate("light.nav.exhibition")}
-          </span>
+          <span className="ds-bar-role">{translate("home.xp")}</span>
         </NavLink>
 
-        <div className="wayfind-links">
+        <div className="ds-bar-links">
           {links.map((link) => (
             <NavLink
               key={link.to}
@@ -157,18 +155,18 @@ const LightNav = () => {
           ))}
         </div>
 
-        <div className="wayfind-tools">
+        <div className="ds-bar-tools">
           <LanguageSwitch />
-          <Link to="/" className="wayfind-dev">
+          <Link to="/" className="ds-bar-dev">
             <CodeBracketIcon className="btn-icon" aria-hidden="true" />
             <span>{translate("light.nav.devMode")}</span>
           </Link>
           <button
             type="button"
             onClick={() => setOpen((o) => !o)}
-            className="wayfind-toggle"
+            className="ds-bar-toggle"
             aria-expanded={open}
-            aria-controls="wayfind-drawer"
+            aria-controls="ds-drawer"
             aria-label={translate("light.nav.menu")}
           >
             {open ? (
@@ -181,7 +179,7 @@ const LightNav = () => {
       </nav>
 
       {open && (
-        <div id="wayfind-drawer" className="wayfind-drawer">
+        <div id="ds-drawer" className="ds-drawer">
           {links.map((link) => (
             <NavLink
               key={link.to}
@@ -193,7 +191,7 @@ const LightNav = () => {
               {link.label}
             </NavLink>
           ))}
-          <Link to="/" className="wayfind-link">
+          <Link to="/" className="ds-bar-link">
             {translate("light.nav.devMode")}
           </Link>
         </div>

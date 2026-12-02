@@ -1,96 +1,17 @@
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowRightIcon } from "@heroicons/react/24/outline";
 import { featuredOnly } from "../projectData";
 import useShowAllProjects from "../useShowAllProjects";
 import useData from "./useData";
-import useSkillLabels from "../skillI18n";
-import RoomHeader from "./RoomHeader";
-import HungWork from "./HungWork";
-import { AiStamp } from "./Cartel";
-import {
-  aiTagOf,
-  byBeginDesc,
-  catalogue,
-  countWorks,
-  mediumOf,
-  workPath,
-  yearLabel,
-  yearSpan,
-} from "./museum";
+import Sheet, { SheetHead, Section } from "./Sheet";
+import { WorksBlock } from "./Works";
+import { catalogue, countWorks, yearSpan } from "./sheetData";
 
-const HANG = ["l", "s", "s", "l", "t", "t", "t"];
-
-export const Checklist = ({ works, numbers }) => {
-  const { t: translate } = useTranslation();
-  const labels = useSkillLabels();
-
-  return (
-    <ol className="checklist">
-      <li className="checklist-head" aria-hidden="true">
-        <span>{translate("light.checklist.no")}</span>
-        <span>{translate("light.checklist.title")}</span>
-        <span>{translate("light.checklist.year")}</span>
-        <span>{translate("light.checklist.medium")}</span>
-        <span />
-      </li>
-      {works.map((work) => {
-        const medium = mediumOf(work, 3);
-        return (
-          <li key={work.id}>
-            <Link to={workPath(work)} className="checklist-row">
-              <span className="checklist-num">{numbers[work.id]}</span>
-              <span className="checklist-title">
-                {work.name}
-                {work.company && (
-                  <span className="checklist-company">{work.company}</span>
-                )}
-              </span>
-              <span className="checklist-year">
-                {yearLabel(work, translate("light.cartel.inProgress"))}
-              </span>
-              <span className="checklist-medium">
-                {work.subProjects
-                  ? translate("light.cartel.series", {
-                      count: work.subProjects.length,
-                    })
-                  : medium.names.map((name) => labels.name(name)).join(", ")}
-              </span>
-              <span className="checklist-end">
-                <AiStamp tag={aiTagOf(work)} />
-                <ArrowRightIcon className="btn-icon" aria-hidden="true" />
-              </span>
-            </Link>
-          </li>
-        );
-      })}
-    </ol>
-  );
-};
-
-export const WorksRoom = ({ items, numbers }) => {
-  const sorted = byBeginDesc(items);
-  const hung = sorted.filter((work) => work.cover);
-  const listed = sorted.filter((work) => !work.cover);
-
-  return (
-    <>
-      {hung.length > 0 && (
-        <div className="hang">
-          {hung.map((work, i) => (
-            <HungWork
-              key={work.id}
-              work={work}
-              number={numbers[work.id]}
-              size={HANG[i % HANG.length]}
-            />
-          ))}
-        </div>
-      )}
-      {listed.length > 0 && <Checklist works={listed} numbers={numbers} />}
-    </>
-  );
-};
+const slug = (text, i) =>
+  `cat-${i + 1}-${String(text)
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")}`;
 
 const LightProjects = () => {
   const { t: translate } = useTranslation();
@@ -98,15 +19,22 @@ const LightProjects = () => {
   const allGroups = data?.projects || [];
   const [showAll, setShowAll] = useShowAllProjects();
   const featured = featuredOnly(allGroups);
-  const groups = showAll ? allGroups : featured;
-  // Catalogue numbers stay the same whatever the filter.
+  const groups = (showAll ? allGroups : featured).filter(
+    (group) => group.items?.length > 0,
+  );
+  // Reference numbers stay the same whatever the filter.
   const numbers = catalogue(allGroups);
   const span = yearSpan(groups);
+  const sections = groups.map((group, i) => ({
+    id: slug(group.category, i),
+    title: group.category,
+  }));
 
   return (
-    <div className="room room--white room--page">
-      <div className="room-inner">
-        <RoomHeader
+    <Sheet
+      sections={sections}
+      head={
+        <SheetHead
           title={translate("light.nav.projects")}
           meta={
             data &&
@@ -121,7 +49,7 @@ const LightProjects = () => {
         >
           {data && (
             <div
-              className="scope"
+              className="ds-scope"
               role="group"
               aria-label={translate("light.works.scope")}
             >
@@ -132,36 +60,35 @@ const LightProjects = () => {
                 <button
                   key={key}
                   type="button"
-                  className="scope-btn"
+                  className="ds-scope-btn"
                   aria-pressed={showAll === value}
                   onClick={() => setShowAll(value)}
                 >
                   {translate(`light.works.${key}`)}
-                  <span className="scope-count">{count}</span>
+                  <span className="ds-scope-count">{count}</span>
                 </button>
               ))}
             </div>
           )}
-        </RoomHeader>
-        <nav className="room-index" aria-label={translate("light.works.rooms")}>
-          {groups.map((group, gi) => (
-            <a key={gi} href={`#salle-${gi}`} className="room-index-link">
-              {group.category}
-              <span className="room-index-count">{group.items.length}</span>
-            </a>
-          ))}
-        </nav>
-        {groups.map((group, gi) => (
-          <section key={gi} id={`salle-${gi}`} className="works-room">
-            <h2 className="works-room-title">
-              {group.category}
-              <span className="works-room-count">{group.items.length}</span>
-            </h2>
-            <WorksRoom items={group.items || []} numbers={numbers} />
-          </section>
-        ))}
-      </div>
-    </div>
+        </SheetHead>
+      }
+    >
+      {groups.map((group, i) => (
+        <Section
+          key={sections[i].id}
+          id={sections[i].id}
+          n={i + 1}
+          title={group.category}
+          aside={
+            <span className="ds-sec-count">
+              {translate("light.works.count", { count: group.items.length })}
+            </span>
+          }
+        >
+          <WorksBlock items={group.items} numbers={numbers} />
+        </Section>
+      ))}
+    </Sheet>
   );
 };
 

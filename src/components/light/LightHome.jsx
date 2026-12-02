@@ -1,189 +1,261 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowRightIcon } from "@heroicons/react/24/outline";
+import { ArrowRightIcon, ArrowUpRightIcon } from "@heroicons/react/24/outline";
 import useData from "./useData";
-import HungWork, { Frame } from "./HungWork";
-import Cartel from "./Cartel";
-import WelcomePanel from "./WelcomePanel";
+import Sheet, { Section, SpecTable, formatDay } from "./Sheet";
+import { Figure } from "./Works";
 import ChronologyAxis from "./ChronologyAxis";
+import { announcement } from "../../announcement";
 import { buildSkills } from "../buildSkills";
 import useSkillLabels from "../skillI18n";
+import { currentRoleIndex } from "../experienceGroups";
+import { sortValue } from "../dateUtils";
 import {
+  AI_TAGS,
   allWorks,
   byBeginDesc,
   catalogue,
   countWorks,
   usageCounts,
-  featuredWork,
-  workPath,
   yearSpan,
-} from "./museum";
+} from "./sheetData";
 
-const HANG = ["l", "s", "s", "l", "t", "t", "t"];
+const SELECTED = 6;
 
-const useFirstVisit = () =>
-  useState(() => {
-    try {
-      if (sessionStorage.getItem("museum-entered")) return false;
-      sessionStorage.setItem("museum-entered", "1");
-      return true;
-    } catch {
-      return false;
-    }
-  })[0];
+const currentRole = (xp) =>
+  xp.roles?.length ? xp.roles[currentRoleIndex(xp.roles)].title : xp.xp;
+
+const MoreLink = ({ to, children }) => (
+  <Link to={to} className="ds-more">
+    {children}
+    <ArrowRightIcon className="btn-icon" aria-hidden="true" />
+  </Link>
+);
 
 const LightHome = () => {
-  const { t: translate } = useTranslation();
+  const { t: translate, i18n } = useTranslation();
   const data = useData();
-  const entering = useFirstVisit();
   const labels = useSkillLabels();
 
   const groups = data?.projects || [];
   const numbers = catalogue(groups);
   const span = yearSpan(groups);
-  const featured = featuredWork(groups);
-  const email = (data?.socials || []).find((s) =>
-    s.link?.startsWith("mailto:"),
+  const total = countWorks(groups);
+  const socials = data?.socials || [];
+  const email = socials.find((s) => s.link?.startsWith("mailto:"));
+  const github = socials.find((s) => /github\.com/.test(s.link || ""));
+  const xps = data?.experiences || [];
+  const school = xps.find((xp) => xp.type === "academic");
+  const message = translate("announcement.message", { defaultValue: "" });
+  const available = announcement.enabled && message.trim();
+
+  const covered = byBeginDesc(
+    allWorks(groups).filter((work) => work.cover && !work.subProjects),
   );
-  const hang = byBeginDesc(
-    allWorks(groups).filter(
-      (work) => work.cover && !work.subProjects && work.id !== featured?.id,
-    ),
-  ).slice(0, HANG.length);
+  const selected = [
+    ...covered.filter((work) => work.important),
+    ...covered.filter((work) => !work.important),
+  ].slice(0, SELECTED);
+
+  const highlights = [
+    span && translate("light.home.projectsCount", { count: total, ...span }),
+    ...[...xps]
+      .filter((xp) => xp.type !== "academic")
+      .sort((a, b) => sortValue(b.startDate) - sortValue(a.startDate))
+      .slice(0, 3)
+      .map((xp) => `${currentRole(xp)} · ${xp.company}`),
+  ].filter(Boolean);
 
   const counts = data ? usageCounts(data.projects) : {};
   const keys = data
     ? Object.values(buildSkills(data))
         .flat()
-        .filter((skill) => skill.important)
+        .filter((skill) => skill.important && !AI_TAGS.includes(skill.name))
         .sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0))
     : [];
 
-  const [first, ...rest] = translate("home.name").split(" ");
+  const sections = [
+    { id: "apercu", title: translate("light.home.overview") },
+    selected.length > 0 && {
+      id: "projets",
+      title: translate("light.home.selected"),
+    },
+    xps.length > 0 && {
+      id: "chronologie",
+      title: translate("light.chronology.title"),
+    },
+    keys.length > 0 && {
+      id: "technos",
+      title: translate("light.home.keyTechniques"),
+    },
+    { id: "contact", title: translate("light.nav.contact") },
+  ].filter(Boolean);
+  const n = (id) => sections.findIndex((s) => s.id === id) + 1;
 
   return (
-    <>
+    <Sheet sections={sections} availability={false}>
       <section
-        className={`room room--violet entrance ${entering ? "is-entering" : ""}`}
+        id="apercu"
+        className="ds-sec ds-overview"
+        aria-labelledby="apercu-h"
       >
-        <div className="entrance-grid">
-          <div className="entrance-title">
-            <h1 className="show-title">
-              <span className="show-line">{first}</span>
-              <span className="show-line">{rest.join(" ")}</span>
-            </h1>
-            <p className="show-sub">
-              {translate("home.xp")}
-              {span && (
-                <>
-                  <span className="show-sep" aria-hidden="true" />
-                  {translate("light.home.works", span)}
-                </>
-              )}
-            </p>
-            <p className="show-statement">
-              {translate("light.home.statement")}
-            </p>
-          </div>
-
-          {featured && (
-            <Link to={workPath(featured)} className="entrance-work hung">
-              <span className="hung-light" aria-hidden="true" />
-              <Frame src={featured.cover} eager />
-              <Cartel work={featured} number={numbers[featured.id]} as="h2" />
-            </Link>
+        <div className="ds-overview-main">
+          <h1 id="apercu-h" className="ds-name">
+            {translate("home.name")}
+          </h1>
+          <p className="ds-role">{translate("home.xp")}</p>
+          <p className="ds-lead">{translate("light.home.statement")}</p>
+          {highlights.length > 0 && (
+            <ul
+              className="ds-bullets"
+              aria-label={translate("light.home.highlights")}
+            >
+              {highlights.map((line) => (
+                <li key={line}>{line}</li>
+              ))}
+            </ul>
           )}
+        </div>
 
-          <WelcomePanel email={email} className="entrance-welcome" />
+        <div className="ds-overview-side">
+          <SpecTable
+            caption={
+              available
+                ? translate("light.welcome.title")
+                : translate("light.availability.title")
+            }
+            rows={[
+              [
+                translate("light.availability.start"),
+                available && (
+                  <span className="mono">
+                    {formatDay(announcement.start, i18n.language)}
+                  </span>
+                ),
+              ],
+              [
+                translate("light.availability.end"),
+                available && (
+                  <span className="mono">
+                    {formatDay(announcement.end, i18n.language)}
+                  </span>
+                ),
+              ],
+              [
+                translate("light.availability.school"),
+                school &&
+                  `${school.company} · ${school.startDate} – ${school.endDate}`,
+              ],
+              [
+                translate("light.availability.email"),
+                email && <a href={email.link}>{email.value}</a>,
+              ],
+            ]}
+          />
+          <div className="ds-actions">
+            <Link to="contact" className="ds-btn ds-btn--primary">
+              {translate("home.contact")}
+              <ArrowRightIcon className="btn-icon" aria-hidden="true" />
+            </Link>
+            {github && (
+              <a
+                href={github.link}
+                target="_blank"
+                rel="noreferrer"
+                className="ds-btn"
+              >
+                {github.name}
+                <ArrowUpRightIcon className="btn-icon" aria-hidden="true" />
+              </a>
+            )}
+          </div>
         </div>
       </section>
 
-      {hang.length > 0 && (
-        <section className="room room--white">
-          <div className="room-inner">
-            <header className="room-head room-head--split">
-              <h2 className="room-title">{translate("light.home.selected")}</h2>
-              <Link to="projects" className="text-link">
-                {translate("light.home.allWorks", {
-                  count: countWorks(groups),
-                })}
-                <ArrowRightIcon className="btn-icon" aria-hidden="true" />
-              </Link>
-            </header>
-            <div className="hang">
-              {hang.map((work, i) => (
-                <HungWork
-                  key={work.id}
-                  work={work}
-                  number={numbers[work.id]}
-                  size={HANG[i]}
-                />
-              ))}
-            </div>
+      {selected.length > 0 && (
+        <Section
+          id="projets"
+          n={n("projets")}
+          title={translate("light.home.selected")}
+          aside={
+            <MoreLink to="projects">
+              {translate("light.home.allWorks", { count: total })}
+            </MoreLink>
+          }
+        >
+          <div className="ds-figs">
+            {selected.map((work, i) => (
+              <Figure
+                key={work.id}
+                work={work}
+                number={numbers[work.id]}
+                eager={i < 3}
+              />
+            ))}
           </div>
-        </section>
+        </Section>
       )}
 
-      {data?.experiences?.length > 0 && (
-        <section className="room room--dark">
-          <div className="room-inner">
-            <header className="room-head room-head--split">
-              <h2 className="room-title">
-                {translate("light.chronology.title")}
-              </h2>
-              <Link to="experiences" className="text-link">
-                {translate("light.home.fullChronology")}
-                <ArrowRightIcon className="btn-icon" aria-hidden="true" />
-              </Link>
-            </header>
-            <ChronologyAxis experiences={data.experiences} compact />
-          </div>
-        </section>
+      {xps.length > 0 && (
+        <Section
+          id="chronologie"
+          n={n("chronologie")}
+          title={translate("light.chronology.title")}
+          aside={
+            <MoreLink to="experiences">
+              {translate("light.home.fullChronology")}
+            </MoreLink>
+          }
+        >
+          <ChronologyAxis experiences={xps} compact />
+        </Section>
       )}
 
       {keys.length > 0 && (
-        <section className="room room--white">
-          <div className="room-inner">
-            <header className="room-head room-head--split">
-              <h2 className="room-title">
-                {translate("light.home.keyTechniques")}
-              </h2>
-              <Link to="skills" className="text-link">
-                {translate("light.home.allTechniques")}
-                <ArrowRightIcon className="btn-icon" aria-hidden="true" />
-              </Link>
-            </header>
-            <ul className="keys">
-              {keys.map((skill) => (
-                <li key={skill.name} className="keys-item">
-                  {labels.name(skill.name)}
-                  {counts[skill.name] > 0 && (
-                    <span className="keys-count">{counts[skill.name]}</span>
-                  )}
-                </li>
-              ))}
-            </ul>
-            <p className="keys-note">{translate("light.home.keysNote")}</p>
-          </div>
-        </section>
+        <Section
+          id="technos"
+          n={n("technos")}
+          title={translate("light.home.keyTechniques")}
+          aside={
+            <MoreLink to="skills">
+              {translate("light.home.allTechniques")}
+            </MoreLink>
+          }
+        >
+          <ul className="ds-keys">
+            {keys.map((skill) => (
+              <li key={skill.name}>
+                <span>{labels.name(skill.name)}</span>
+                <span className="ds-leader" aria-hidden="true" />
+                <span className="ds-count">{counts[skill.name] || "—"}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="ds-note">{translate("light.home.keysNote")}</p>
+        </Section>
       )}
 
-      <section className="room room--violet desk-close">
-        <div className="room-inner">
-          <h2 className="desk-title">{translate("light.desk.title")}</h2>
-          {email && (
-            <a href={email.link} className="desk-mail">
-              {email.value}
-            </a>
-          )}
-          <Link to="contact" className="btn btn--ink">
-            {translate("light.desk.all")}
-            <ArrowRightIcon className="btn-icon" aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
-    </>
+      <Section
+        id="contact"
+        n={n("contact")}
+        title={translate("light.nav.contact")}
+        aside={<MoreLink to="contact">{translate("light.desk.all")}</MoreLink>}
+      >
+        <SpecTable
+          className="ds-spec--wide"
+          rows={socials.map((social) => [
+            social.name,
+            <a
+              href={social.link}
+              target={social.link.startsWith("http") ? "_blank" : undefined}
+              rel="noreferrer"
+            >
+              {social.value}
+            </a>,
+          ])}
+        />
+      </Section>
+    </Sheet>
   );
 };
 

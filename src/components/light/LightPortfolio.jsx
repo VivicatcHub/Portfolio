@@ -10,8 +10,9 @@ import LightProjectBundle from "./LightProjectBundle";
 import LightProjectDetail from "./LightProjectDetail";
 import LightSkills from "./LightSkills";
 import LightContact from "./LightContact";
-import "@fontsource-variable/archivo/wdth";
-import "./museum.css";
+import "@fontsource-variable/hanken-grotesk";
+import "@fontsource-variable/jetbrains-mono";
+import "./sheet.css";
 
 const LightPortfolio = () => {
   const { t: translate, i18n } = useTranslation();
@@ -22,12 +23,12 @@ const LightPortfolio = () => {
   }, [pathname]);
 
   return (
-    <div className="museum" lang={i18n.language}>
-      <a href="#salle" className="skip-link">
+    <div className="ds" lang={i18n.language}>
+      <a href="#contenu" className="skip-link">
         {translate("light.skip")}
       </a>
       <LightNav />
-      <main id="salle" className="museum-main">
+      <main id="contenu" className="ds-main">
         <Routes>
           <Route index element={<LightHome />} />
           <Route path="experiences" element={<LightExperiences />} />
@@ -39,13 +40,13 @@ const LightPortfolio = () => {
           <Route path="*" element={<Navigate to="" replace />} />
         </Routes>
       </main>
-      <footer className="colophon">
-        <div className="colophon-inner">
+      <footer className="ds-foot">
+        <div className="ds-foot-inner">
           <p>
             © {new Date().getFullYear()} {translate("home.name")} ·{" "}
             {translate("light.footer.made")}
           </p>
-          <Link to="/" className="colophon-link">
+          <Link to="/" className="ds-foot-link">
             <CodeBracketIcon className="btn-icon" aria-hidden="true" />
             {translate("light.nav.devMode")}
           </Link>

@@ -11,26 +11,27 @@
       "skills": "Skills",
       "contact": "Contact",
       "devMode": "Dev mode",
-      "exhibition": "Retrospective",
       "language": "Language",
       "label": "Main navigation",
       "menu": "Menu"
     },
     "home": {
-      "hello": "Hi, I'm",
-      "intro": "A passionate developer, I create websites, video games, and useful software. Discover my work below, or switch back to the dev (VS Code) portfolio anytime.",
-      "works": "Projects {{from}}–{{to}}",
       "statement": "Epitech student (class of 2029), I build websites, video games and useful tools, most of them written without AI.",
       "selected": "Selected projects",
       "allWorks_one": "All projects ({{count}})",
       "allWorks_other": "All projects ({{count}})",
-      "fullChronology": "Full chronology",
+      "fullChronology": "Full timeline",
       "keyTechniques": "Key tech",
-      "allTechniques": "Full tech index",
-      "keysNote": "The number is how many projects use the tech."
+      "allTechniques": "All tech",
+      "keysNote": "The number is how many projects use the tech.",
+      "overview": "Overview",
+      "projectsCount_one": "{{count}} published project, {{from}}–{{to}}",
+      "projectsCount_other": "{{count}} published projects, {{from}}–{{to}}",
+      "highlights": "Highlights"
     },
     "contact": {
-      "intro": "Feel free to reach out through any of the channels below."
+      "intro": "Feel free to reach out through any of the channels below.",
+      "write": "Write an email"
     },
     "skip": "Skip to content",
     "footer": {
@@ -44,26 +45,30 @@
       "all": "All contact options"
     },
     "cartel": {
-      "cat": "Cat. {{n}}",
       "inProgress": "ongoing",
       "series_one": "Series of {{count}} project",
       "series_other": "Series of {{count}} projects",
-      "more": "+{{count}}"
+      "more": "+{{count}}",
+      "ref": "Ref. {{n}}"
     },
     "checklist": {
-      "no": "No.",
+      "no": "Ref.",
       "title": "Project",
       "year": "Year",
-      "medium": "Medium"
+      "stack": "Tech",
+      "team": "Team",
+      "ai": "AI"
     },
     "works": {
       "count_one": "{{count}} project",
       "count_other": "{{count}} projects",
-      "intro": "Every project hangs with its wall label: dates, tech, duration, team, and whether it was made with or without AI.",
-      "rooms": "Rooms",
+      "intro": "Projects with a screenshot appear as figures, the rest in a table. For each one: dates, tech, team, and whether it was made with or without AI.",
       "scope": "Projects shown",
       "featured": "Featured",
-      "all": "All"
+      "all": "All",
+      "categories": "Categories",
+      "figures": "Figures",
+      "list": "Other projects"
     },
     "detail": {
       "date": "Dates",
@@ -72,11 +77,13 @@
       "with": "With",
       "context": "Context",
       "status": "Status",
-      "studies": "More views",
-      "studyAlt": "{{name}}, view {{n}}"
+      "studies": "Screenshots",
+      "studyAlt": "{{name}}, view {{n}}",
+      "specs": "Specifications",
+      "description": "Description"
     },
     "chronology": {
-      "title": "Chronology",
+      "title": "Timeline",
       "today": "Today",
       "future": "Upcoming",
       "ends": "Ended: {{name}} ({{date}})",
@@ -87,6 +94,20 @@
       "count_other": "{{count}} techs",
       "intro": "Everything I have used in my projects, with the number of projects each technique appears in.",
       "key": "Key skill"
+    },
+    "toc": "Contents",
+    "sections": "Page sections",
+    "availability": {
+      "title": "Availability",
+      "status": "Status",
+      "looking": "Looking for",
+      "school": "Education",
+      "email": "Email",
+      "start": "Start",
+      "end": "End"
+    },
+    "experiences": {
+      "timeline": "Timeline"
     }
   },
   "navBar": {

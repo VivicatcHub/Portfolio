@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import useData from "./useData";
 import useSkillLabels from "../skillI18n";
 import { parseDateParts, sortValue } from "../dateUtils";
-import RoomHeader from "./RoomHeader";
+import Sheet, { SheetHead, Section } from "./Sheet";
 import ChronologyAxis from "./ChronologyAxis";
 import { currentRoleIndex } from "../experienceGroups";
 
@@ -73,82 +73,93 @@ const LightExperiences = () => {
     }))
     .filter((row) => row.begun.length > 0 || row.ended.length > 0);
 
+  const sections = [
+    { id: "chronologie", title: translate("light.experiences.timeline") },
+    ...years.map(({ year }) => ({ id: `annee-${year}`, title: String(year) })),
+  ];
+
   return (
-    <div className="room room--dark room--page">
-      <div className="room-inner">
-        <RoomHeader
+    <Sheet
+      sections={sections}
+      head={
+        <SheetHead
           title={translate("light.nav.experiences")}
           meta={xps.length > 0 && `${from}–${to}`}
         />
+      }
+    >
+      <Section
+        id="chronologie"
+        n={1}
+        title={translate("light.experiences.timeline")}
+      >
         <ChronologyAxis experiences={xps} />
+      </Section>
 
-        <ol className="years">
-          {years.map(({ year, begun, ended }) => (
-            <li
-              key={year}
-              className={`year ${year > thisYear ? "is-future" : ""}`}
-            >
-              <p className="year-num">{year}</p>
-              <div className="year-body">
-                {begun.map((xp) => {
-                  const skills = flattenSkills(xp.skills);
-                  return (
-                    <article key={xp.id || xp.company} className="xp">
-                      <h2 className="xp-org">{xp.company}</h2>
-                      {xp.roles?.length ? (
-                        <XpRoles roles={xp.roles} />
-                      ) : (
-                        <p className="xp-role">{xp.xp}</p>
-                      )}
-                      <p className="xp-period">
-                        <span
-                          className={`xp-type xp-type--${xp.type || "professional"}`}
-                        >
-                          {translate(
-                            `experiences.categories.${xp.type || "professional"}`,
-                          )}
-                        </span>
-                        {" · "}
-                        {xp.startDate} – {xp.endDate}
-                      </p>
-                      {xp.description && (
-                        <p className="xp-desc">{xp.description}</p>
-                      )}
-                      {skills.length > 0 && (
-                        <div className="xp-skills">
-                          <h3 className="xp-skills-title">
-                            {translate("experiences.skillsLabel")}
-                          </h3>
-                          <ul>
-                            {skills.map((name) => (
-                              <li key={name}>{labels.name(name)}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                    </article>
-                  );
-                })}
-                {ended.length > 0 && (
-                  <ul className="year-ends">
-                    {ended.map((xp) => (
-                      <li key={xp.id || xp.company}>
-                        {translate(
-                          year > thisYear
-                            ? "light.chronology.endsPlanned"
-                            : "light.chronology.ends",
-                          { name: xp.company, date: xp.endDate },
-                        )}
-                      </li>
-                    ))}
-                  </ul>
+      {years.map(({ year, begun, ended }, yi) => (
+        <Section
+          key={year}
+          id={`annee-${year}`}
+          n={yi + 2}
+          title={String(year)}
+          className={`ds-year ${year > thisYear ? "is-future" : ""}`}
+        >
+          {begun.map((xp) => {
+            const skills = flattenSkills(xp.skills);
+            const type = xp.type || "professional";
+            return (
+              <article key={xp.id || xp.company} className="xp">
+                <div className="xp-head">
+                  <h3 className="xp-org">{xp.company}</h3>
+                  <p className="xp-period">
+                    <span className={`xp-type xp-type--${type}`}>
+                      {translate(`experiences.categories.${type}`)}
+                    </span>
+                    <span className="xp-dates">
+                      {xp.startDate} – {xp.endDate}
+                    </span>
+                  </p>
+                </div>
+                {xp.roles?.length ? (
+                  <XpRoles roles={xp.roles} />
+                ) : (
+                  <p className="xp-role">{xp.xp}</p>
                 )}
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </div>
+                {xp.description && <p className="xp-desc">{xp.description}</p>}
+                {skills.length > 0 && (
+                  <div className="xp-skills">
+                    <h4 className="xp-skills-title">
+                      {translate("experiences.skillsLabel")}
+                    </h4>
+                    <ul>
+                      {skills.map((name) => (
+                        <li key={name} className="ds-chip">
+                          {labels.name(name)}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </article>
+            );
+          })}
+          {ended.length > 0 && (
+            <ul className="year-ends">
+              {ended.map((xp) => (
+                <li key={xp.id || xp.company}>
+                  {translate(
+                    year > thisYear
+                      ? "light.chronology.endsPlanned"
+                      : "light.chronology.ends",
+                    { name: xp.company, date: xp.endDate },
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
+        </Section>
+      ))}
+    </Sheet>
   );
 };
 
