@@ -274,149 +274,185 @@
     },
     "items": {
       "corewar": {
-        "description": "Un projet ayant pour but de découvrir l'Assembler en créant ses propres champions concourant dans le projet Corewar. Ces champions sont ensuite utilisé pour concourir au tournoi Corewar organisé chaque année à Epitech."
+        "description": "Mes champions Corewar : de petits programmes en assembleur qui s'affrontent dans une mémoire partagée, pour le tournoi Corewar annuel d'Epitech."
       },
       "42sh": {
-        "description": "Recréation en C du shell Bash par défaut de Linux, avec l'implémentation de ses principales fonctionnalités, telles que l'exécution de commandes, les redirections, les pipes, la gestion des variables d'environnement et des processus, afin de reproduire fidèlement le comportement d'un shell Unix."
+        "description": "Un shell Unix recodé de zéro en C : pipes, redirections, variables d'environnement et gestion des processus."
       },
       "piscine-unix-c": {
         "name": "Piscine Unix & C"
       },
       "days-de-piscine": {
-        "description": "Un stage d'intégration intensif de plusieurs semaines pour découvrir Bash et le langage C. Il s'agissait de recoder les fonctions de base de la libc comme strlen et strcmp, puis des binaires Unix plus complexes comme cat et grep, afin d'acquérir de solides bases en programmation bas niveau."
+        "description": "Plusieurs semaines intensives pour apprendre Bash et le C, en recodant la libc (strlen, strcmp...) puis des commandes Unix comme cat et grep."
       },
       "star": {
-        "description": "Un court exercice en C qui dessine dans le terminal une étoile ASCII de la taille passée en paramètre."
+        "description": "Un court exercice en C qui dessine dans le terminal une étoile ASCII de la taille voulue."
       },
       "countisland": {
-        "description": "Un projet algorithmique en C qui recherche la plus grande île d'un océan en 2D en explorant et en mesurant les zones de terre connectées."
+        "description": "Un algorithme en C qui trouve la plus grande île d'un océan en 2D."
       },
       "myprintf": {
-        "description": "Une réimplémentation de la fonction printf du C, gérant les principaux flags de format (%s, %d, %f, %lld...) et reproduisant fidèlement son comportement d'affichage."
+        "description": "printf recodé en C, avec ses principaux flags (%s, %d, %f, %lld...)."
       },
       "applied-maths-1": {
         "name": "Mathématiques Appliquées I"
       },
       "pong-101": {
-        "description": "Une bibliothèque Python implémentant les calculs mathématiques nécessaires à un jeu de Pong, avec un soin particulier apporté aux fondations algorithmiques."
+        "description": "Une bibliothèque Python qui calcule les mathématiques d'une partie de Pong."
       },
       "architect-102": {
-        "description": "Un projet Python appliquant de nombreuses transformations (rotation, etc.) à des vecteurs mathématiques, pour explorer l'algèbre linéaire en pratique."
+        "description": "L'algèbre linéaire en pratique : un outil Python qui fait tourner, agrandit et transforme des vecteurs."
       },
       "neutrinos-104": {
-        "description": "Un programme Python qui reçoit des valeurs une à une et calcule au fur et à mesure la moyenne arithmétique, la moyenne harmonique et l'écart-type à partir des entrées courantes et précédentes."
+        "description": "Un programme Python qui met à jour la moyenne, la moyenne harmonique et l'écart-type d'une série de valeurs au fil de l'eau."
       },
       "applied-maths-2": {
         "name": "Mathématiques Appliquées II"
       },
       "interstonar": {
-        "description": "Une simulation du déplacement et des collisions d'un astre voyageant dans l'espace, mêlant physique, mathématiques et optimisation des performances."
+        "description": "La simulation d'un corps céleste qui traverse l'espace et de ses collisions, entre physique, maths et optimisation."
       },
       "stone-analysis": {
-        "description": "Un outil en ligne de commande en Python qui trouve les fréquences dominantes d'un fichier WAV grâce à une FFT écrite à la main, et qui cache des messages texte dans un son sur une porteuse ultrasonore (22 kHz) du second canal, à la croisée des mathématiques et du traitement du signal."
+        "description": "Un CLI Python qui trouve les fréquences dominantes d'un WAV avec une FFT écrite à la main, et cache des messages dans les ultrasons."
       },
       "organized": {
-        "description": "Un faux gestionnaire de base de données de type SQL entièrement écrit en C, prenant en charge des commandes telles que ADD, DEL, SORT et DISP pour stocker et manipuler des enregistrements structurés."
+        "description": "Une mini base de données façon SQL en C, avec les commandes ADD, DEL, SORT et DISP."
       },
       "secured": {
-        "description": "Une implémentation d'une table de hachage en C, explorant les fonctions de hachage et la gestion des collisions pour un stockage clé/valeur rapide."
+        "description": "Une table de hachage en C : fonctions de hachage, gestion des collisions et recherche clé/valeur rapide."
       },
       "myhunter": {
-        "description": "Une recréation du célèbre jeu d'arcade Duck Hunt en C à l'aide de la bibliothèque graphique CSFML, avec sprites, animations et mécaniques de tir."
+        "description": "Duck Hunt recréé en C avec la CSFML."
       },
       "myradar": {
-        "description": "Un simulateur de vol et de crash axé sur l'optimisation : les calculs de déplacement et de collision sont optimisés pour passer de 100 à 1 000 puis 100 000 avions simultanés."
+        "description": "Un simulateur de vols et de crashs en C, optimisé pour passer de 100 à 100 000 avions en même temps."
       },
       "myls": {
-        "description": "Une réimplémentation de la commande Linux « ls » en C, reproduisant ses principales options d'affichage du contenu des répertoires."
+        "description": "La commande `ls` recodée en C, avec ses principales options."
       },
       "mytop": {
-        "description": "Une réimplémentation de la commande Linux « top » en C, affichant les processus et l'utilisation des ressources système en temps réel."
+        "description": "La commande `top` recodée en C : processus et ressources système en temps réel."
       },
       "mysudo": {
-        "description": "Une réimplémentation de la commande Linux « sudo » en C, gérant l'élévation de privilèges, la vérification des permissions et l'exécution de commandes en tant qu'autre utilisateur."
+        "description": "La commande `sudo` recodée en C : vérification des droits et exécution en tant qu'un autre utilisateur."
       },
       "myworld": {
-        "description": "Une simulation 3D d'un monde et de son relief, développée en C avec la bibliothèque CSFML et optimisée pour afficher de grands paysages de façon fluide."
+        "description": "Un monde en 3D et son relief, rendu en C avec la CSFML."
       },
       "a-maze-d": {
-        "description": "Un projet en C qui trouve le plus court chemin dans un graphe pondéré, en appliquant des algorithmes de recherche de chemin à des structures de type labyrinthe."
+        "description": "Un projet en C qui trouve le plus court chemin dans un graphe pondéré."
       },
       "robot-factory": {
-        "description": "Un compilateur, écrit en C, qui traduit le langage assembleur fictif du Corewar d'Epitech en bytecode exécutable pour la machine virtuelle Corewar."
+        "description": "Un assembleur en C qui compile les champions Corewar en bytecode pour la machine virtuelle."
       },
       "corewar-vm": {
-        "description": "Une implémentation du célèbre Corewar d'Epitech : les champions assembleur créés avec Robot Factory sont chargés et interprétés dans une mémoire virtuelle partagée, où ils s'affrontent pour survivre."
+        "description": "Le célèbre Corewar d'Epitech : une machine virtuelle où des champions en assembleur se battent pour survivre dans une mémoire partagée."
       },
       "wolf3d": {
-        "description": "Une recréation du légendaire Wolfenstein 3D en C avec la CSFML, utilisant le raycasting pour afficher un monde en fausse 3D immersif à partir d'une simple carte 2D."
+        "description": "Wolfenstein 3D recréé en C avec la CSFML, grâce au raycasting."
       },
       "cuddle": {
-        "description": "Une réimplémentation en C de la bibliothèque Python pandas, reconstruisant la manipulation de dataframes à partir de zéro, comme un premier pas vers la data science et l'IA."
+        "description": "pandas de Python recodé en C : des data frames de zéro, un premier pas vers la data science."
       },
       "epytodo": {
-        "description": "Un premier projet web full-stack : une application de to-do simple avec son propre backend et sa base de données, pour découvrir le développement web de bout en bout."
+        "description": "Mon premier projet full-stack : une app de to-do avec son propre backend et sa base de données."
       },
       "piscine-paradigmes": {
         "name": "Piscine des Paradigmes",
-        "description": "Un séminaire de plusieurs semaines pour explorer les principaux paradigmes de programmation : orienté objet, fonctionnel et bien d'autres... à travers le C++, le Rust et le Haskell, afin de gagner en aisance sur des langages et des approches très différents."
+        "description": "Plusieurs semaines sur les paradigmes de programmation (objet, fonctionnel...) à travers le C++, Rust et Haskell."
       },
       "myftp": {
-        "description": "Un serveur FTP mono-processus écrit en C selon la RFC 959, qui gère de nombreux clients à la fois grâce à poll, avec des transferts de données en mode passif (PASV) et actif (PORT), un compte anonyme et un testeur shell pour les tests fonctionnels."
+        "description": "Un serveur FTP en C conforme à la RFC 959, qui sert de nombreux clients à la fois avec poll."
       },
       "myteams": {
-        "description": "Un clone simplifié de Microsoft Teams dans le terminal : un serveur TCP écrit en C et un client en ligne de commande écrit en C++. Les utilisateurs peuvent s'envoyer des messages privés, créer des équipes, des canaux, des fils et des réponses, s'abonner à des équipes et recevoir des notifications en direct, et toutes les données sont sauvegardées en JSON à l'arrêt du serveur."
+        "description": "Microsoft Teams dans le terminal : un serveur en C et un client en C++, avec équipes, canaux, fils de discussion et notifications en direct."
       },
       "codewash": {
-        "description": "Un projet web complet mais mal architecturé confié pour être nettoyé : refonte de l'architecture, correction de bugs éparpillés, ajout de tests fonctionnels et mise en place d'une chaîne CI/CD. En somme, « laver » le code."
+        "description": "Un projet web mal architecturé à « laver » : refactorisation, corrections de bugs, tests fonctionnels et CI/CD."
       },
       "panoramix": {
-        "description": "Une introduction à la programmation concurrente en C qui simule le village gaulois attaqué par les Romains pendant que Panoramix prépare la potion magique : chaque villageois est un thread qui boit dans une marmite partagée, et le druide est réveillé pour la remplir. L'état partagé est protégé par des mutex et le druide est réveillé grâce à un sémaphore."
+        "description": "Le village gaulois en threads : les villageois boivent dans une marmite partagée et le druide la remplit, le tout synchronisé par mutex et sémaphores."
       },
       "the-plazza": {
-        "description": "Une spécialisation en programmation concurrente en C++20 simulant une pizzeria : la réception lit les commandes dans le shell et les répartit via IPC entre des cuisines (processus enfants), chacune faisant travailler un pool de cuisiniers (threads) avec son propre stock d'ingrédients. Les cuisines sont créées à la demande et ferment après 5 secondes d'inactivité. En bonus, une réception web en React, appuyée sur un serveur Express, pilote le programme."
+        "description": "Une pizzeria simulée en C++20 : les cuisines sont des processus, les cuisiniers des threads, et les commandes circulent par IPC."
       },
       "zappy": {
-        "description": "Un projet de fin d'année simulant un petit jeu de gestion de tribu dans un monde partagé, où des équipes pilotées par IA récoltent des pierres et accomplissent des rituels pour monter de niveau. Il se découpe en trois grandes parties :\n- un serveur C++ qui communique en TCP avec le GUI et l'IA, stocke l'état du monde, calcule les commandes, gère le flood et sécurise les actions\n- un GUI raylib proposant une vue 2D isométrique lisible et une vue 3D spectaculaire, capable aussi d'enregistrer et de rejouer les parties\n- et une intelligence artificielle en Python qui donne les ordres aux joueurs de notre équipe et les coordonne par des messages encodés. Il a été présenté devant toute la promo et leurs familles."
+        "description": "Notre projet de fin d'année : des équipes d'IA s'affrontent dans un monde partagé, avec un serveur C++, une interface raylib 2D/3D et une IA en Python. Présenté à toute la promo et à leurs familles."
       },
       "soundboardtty": {
-        "description": "Développement d'un soundboard entièrement en TTY en C avec ncurses, permettant de parcourir et de déclencher des extraits sonores MP3 et WAV depuis une interface texte pilotée au clavier. Le projet est fourni avec un installateur et peut être utilisé de deux manières différentes :\n- Directement depuis le terminal à l'aide d'arguments en ligne de commande (ajouter, modifier, supprimer ou jouer un son).\n- Via une interface interactive ncurses avec des raccourcis clavier."
+        "description": "Une soundboard qui vit dans le terminal : parcourez et jouez vos sons depuis une interface ncurses ou directement en ligne de commande."
       },
       "dragonflyman": {
-        "description": "Ma première game jam, qui avait pour thème 'Bug'. Durant le week-end, j'ai réalisé mon premier jeu sur Unity : un mini merge game de fourmis et de libellules.\nLe concept est simple : au début de chaque manche, vous recevez une fourmi de niveau 1. Vous choisissez ensuite comment répartir vos insectes entre trois chemins différents, en en attribuant au moins un et jusqu'à trois. Chaque chemin peut être l'un des suivants :\n- Piège : chaque insecte envoyé sur ce chemin peut perdre un niveau.\n- Combat : si le niveau cumulé de vos insectes est inférieur à celui de l'ennemi, ils reviennent blessés. Sinon, l'ennemi vous rejoint.\n- Coffre : il contient un insecte. Plus le niveau de vos insectes est élevé, plus vous avez de chances de le recruter.\n\nEntre les manches, vous pouvez fusionner deux insectes du même type et du même niveau pour créer une version plus forte, de niveau supérieur.\nVotre objectif est de faire grandir les insectes les plus forts possible.\nL'ensemble du projet a été développé en un seul week-end, je me suis donc concentré sur l'implémentation du gameplay plutôt que sur le soin apporté aux visuels."
+        "description": "Ma première game jam (thème : « Bug ») : un merge game Unity fait en un week-end, où l'on envoie fourmis et libellules entre pièges, combats et coffres pour élever les insectes les plus forts."
       },
       "portfolio-code": {
-        "description": "Vous le connaissez déjà :P\nLa version développeur de mon portfolio, pensée comme un éditeur VS Code : chaque section est un fichier ouvert dans son propre onglet (home.jsx, experiences.json, projects.css...), avec un explorateur de fichiers, des projets affichés sous forme de règles CSS et un bloc-notes fonctionnel basé sur l'éditeur Monaco. Disponible en français, en anglais, en japonais et en coréen, et entièrement réalisée sans IA."
+        "description": "Vous le connaissez déjà :P Mon portfolio développeur, pensé comme un éditeur VS Code : chaque section est un fichier ouvert dans son propre onglet."
       },
       "portfolio-pro": {
-        "description": "La version professionnelle de mon portfolio, conçue comme une rétrospective de musée : chaque projet est accroché au mur avec son cartel (dates, technos, équipe, avec ou sans IA), les expériences sont disposées sur une frise chronologique et les compétences sont listées avec le nombre de projets dans lesquelles elles apparaissent. Elle partage les mêmes données que la version code, et a été réalisée avec l'aide de l'IA."
+        "description": "Mon portfolio professionnel, mis en scène comme une rétrospective de musée : chaque projet est accroché au mur avec son cartel."
       },
       "idepitech": {
-        "description": "Développement d'un IDE entièrement accessible depuis le navigateur, conçu pour apprendre la programmation et réaliser de petits projets en Python, C et HTML/CSS/JavaScript. Le code s'exécute sur la machine de l'utilisateur : Python grâce à Pyodide et le C grâce à Clang compilé en WebAssembly.\nLa plateforme propose un parcours d'exercices corrigés automatiquement, des projets guidés avec leur propre sujet et visualiseur, un glossaire, une page de statistiques avec XP, niveaux et succès, un agenda des événements du campus et plusieurs thèmes. Un backend en Go avec une base PostgreSQL sauvegarde le profil des utilisateurs ainsi que les thèmes et avatars qu'ils débloquent en montant de niveau et en terminant des projets guidés. Elle a été pensée pour permettre aux membres de l'association Manta d'organiser et d'animer les 'Coding-Clubs' de manière plus simple, plus efficace et plus collaborative."
+        "description": "Un IDE entièrement dans le navigateur pour apprendre Python, le C et le web, avec exercices, projets guidés, XP et thèmes à débloquer. Conçu pour animer les Coding Clubs de l'association Manta."
       },
       "hod-showcase": {
-        "description": "Développement d'un site vitrine pour l'association Heaven of Dice, avec récupération automatique des données directement depuis les documents Google Drive publics et le Google Agenda de l'association, afin de faciliter la mise à jour et la diffusion des informations. Le site affiche l'organigramme du Conseil d'Administration, un agenda des événements à venir, la liste des XP Epitech accessibles aux membres, un catalogue de tous les jeux de Heaven of Dice, ainsi que les decks Commander Magic: The Gathering de l'association, dont les cartes sont récupérées via l'API Scryfall."
+        "description": "Le site vitrine de l'association Heaven of Dice, alimenté directement par son Google Drive et son Agenda : évènements, bureau, ludothèque et decks Magic."
       },
       "hod-ads": {
-        "description": "Un générateur d'affiches pour les évènements de l'association Heaven of Dice, pour que n'importe quel membre du bureau puisse publier une affiche sans ouvrir un logiciel de graphisme. Chaque affiche reprend le couvercle d'une boîte de jeu de la collection HOD : la couleur et le motif de l'un des 7 pôles du club (TCG, Jeux de société, Wargames, Poker...), le phénix HOD et un bandeau avec la date ou la récurrence, les horaires, la salle et le prix d'entrée.\nOn remplit une fiche, on choisit un style « Boîte » ou « Sobre », une édition hebdomadaire ou spéciale et d'éventuelles assos partenaires, puis on exporte l'affiche en PNG, JPG ou PDF pour Instagram (post, carré, story), pour écran (Full HD, Discord) ou pour l'impression A4 (portrait ou paysage) en 300 dpi, avec en option des QR codes vers les serveurs Discord des assos. Tout fonctionne dans le navigateur, et la fiche est mémorisée entre deux visites."
+        "description": "Un générateur d'affiches pour les évènements Heaven of Dice : on remplit un formulaire et on obtient une affiche façon boîte de jeu, prête pour Instagram, Discord ou l'impression."
       },
       "gotoprojects": {
-        "description": "Développement d'un outil Linux permettant d'automatiser le lancement de l'environnement de travail d'un projet : ouverture de VS Code dans le bon répertoire, exécution des commandes nécessaires, synchronisation avec Git (git pull), ainsi que toute autre étape récurrente afin de simplifier et d'accélérer le démarrage d'un projet. Les projets sont déclarés dans un fichier JSON, peuvent être listés et sont retrouvés par leur nom, sans tenir compte de la casse."
+        "description": "Une commande Linux qui ouvre n'importe quel projet en un mot : bon dossier, VS Code, git pull et les commandes de démarrage habituelles."
       },
       "solo-leveling": {
-        "description": "Développement d'un site web inspiré de l'univers visuel de l'œuvre coréenne Solo Leveling, conçu pour aider les utilisateurs à suivre leurs objectifs et leurs résolutions sportives grâce à une interface immersive et motivante. Le site a ensuite été refondu et propose désormais plusieurs thèmes."
+        "description": "Un suivi sportif dans l'univers de Solo Leveling : vos objectifs deviennent des quêtes pour monter de niveau."
       },
       "easytowerofgod": {
-        "description": "Développement d'une extension de navigateur pour Chrome et Firefox permettant d'améliorer l'expérience de lecture de 'Tower of God' sur Webtoon, avec l'intégration d'une interface de recherche d'informations issue du wiki de l'œuvre, accessible directement sans interrompre la lecture du chapitre. Elle assombrit aussi le fond autour du lecteur et retient le dernier chapitre lu pour le rouvrir en un clic. Il s'agissait de ma première extension de navigateur, et l'objectif principal était d'apprendre à en développer une, tout en me facilitant la lecture de Tower of God."
+        "description": "Une extension Chrome et Firefox pour lire Tower of God sur Webtoon avec le wiki à portée de clic, sans quitter le chapitre."
       },
       "zfvod": {
-        "description": "Développement d'un back-office pour le projet ZFVOD, ainsi que participation à sa maintenance et à son évolution. ZFVOD est une application Windows permettant la diffusion et la lecture de contenus vidéo sur les bornes interactives de salles de sport."
+        "description": "Back-office et maintenance de ZFVOD, une application Windows qui diffuse des vidéos sur des bornes interactives en salle de sport."
       },
       "cv": {
-        "description": "Création d'un CV en HTML modifiable en changeant seulement un fichier de configuration JSON. Idée inspirée par LAFOLIE \"LORAY\" Evan. Ce CV compatible ATS peut facilement être adapté à différentes candidatures en mettant simplement à jour la configuration JSON, où chaque section peut être affichée ou masquée, et s'exporte en PDF sur une seule page A4."
+        "description": "Un CV HTML compatible ATS piloté par un seul fichier JSON, avec une version par domaine et un export PDF en un clic. Idée de LAFOLIE \"LORAY\" Evan."
       },
       "mypgp": {
-        "description": "Un outil en ligne de commande qui chiffre et déchiffre des messages avec XOR, AES, RSA et deux schémas PGP hybrides (RSA + XOR, RSA + AES), le tout implémenté de zéro en C++20, y compris les grands entiers nécessaires à la génération des clés RSA. Une petite page web locale permet d'essayer chaque mode, et un testeur boîte noire compare le programme à une implémentation de référence en Python sur 589 cas, lancé par une pipeline de CI."
+        "description": "Du chiffrement XOR, AES, RSA et PGP codé de zéro en C++20, grands entiers compris."
+      },
+      "vividle": {
+        "description": "Un jeu quotidien où l'on devine un personnage de Naruto, One Piece ou Tower of God. Ajouter un univers ne demande que deux fichiers JSON."
+      },
+      "mcuorder": {
+        "description": "Tous les films et séries Marvel sur un seul mur d'affiches, dans l'ordre de sortie ou chronologique, avec filtres par personnage ou acteur et liste des vus."
+      },
+      "flemmedehost": {
+        "description": "La flemme d'acheter un nom de domaine par projet : une seule page qui liste tous mes projets hébergés, avec recherche et installable comme une app."
+      },
+      "epitechtools": {
+        "description": "Tapez une adresse Epitech pour afficher son QR code en plein écran, ouvrir la photo de l'étudiant et garder vos favoris."
+      },
+      "otousan-reborn": {
+        "description": "Un site coloré où les enfants apprennent du vocabulaire dans plusieurs langues grâce à de petits jeux."
+      },
+      "todocharts": {
+        "description": "Un suivi d'habitudes avec une grille mensuelle, une courbe de progression et des stats par habitude, sauvegardable sur Google Drive."
+      },
+      "tek3prevision": {
+        "description": "Pour planifier ma Tek3 à Epitech : une frise des projets et les crédits obtenus ou prévus pour chaque roadblock."
+      },
+      "hod-tournaments": {
+        "description": "Les classements en direct des tournois Heaven of Dice, tirés d'un Google Sheet et rafraîchis toutes les 30 secondes."
+      },
+      "oceancode": {
+        "description": "Comme une piscine, mais en plus grand : de petits exercices résolus dans plein de langages (C, Rust, Haskell, Zig, OCaml...) pour découvrir d'autres façons de programmer."
+      },
+      "readme-help": {
+        "description": "Un guide pour écrire un super README GitHub, des bases aux astuces les plus cool."
+      },
+      "corewar-learning": {
+        "description": "Des exercices par niveaux pour apprendre les techniques des bons champions Corewar, chaque niveau étant vérifié par une VM modifiée."
+      },
+      "geoemploi": {
+        "description": "Un service public (fictif) de recherche d'emploi autour d'une carte des offres, avec des espaces pour les chercheurs d'emploi, les employeurs et l'administration."
       }
     }
   },

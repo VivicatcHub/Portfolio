@@ -44,7 +44,8 @@
     "DE MUIZON Ferréol": "https://github.com/ferreoljdm",
     "RISS Pierre": "https://github.com/pierreRISS",
     "MORAT Léo": "https://github.com/someone3332",
-    "SILVESTRE Edouard": "https://github.com/edouardsilvestre"
+    "SILVESTRE Edouard": "https://github.com/edouardsilvestre",
+    "SIMONET Romain": "https://github.com/Romain-Simonet"
   },
   "projects": [
     {
@@ -60,7 +61,7 @@
           "personCount": 1,
           "link": "/",
           "github": "https://github.com/VivicatcHub/Portfolio",
-          "description": "You already know it :P\nThe developer version of my portfolio, styled like a VS Code editor: every section is a file opened in its own tab (home.jsx, experiences.json, projects.css...), with a file explorer, projects displayed as CSS rules and a working notepad built on the Monaco editor. Available in French, English, Japanese and Korean, and written entirely without AI.",
+          "description": "You already know it :P My developer portfolio, built like a VS Code editor: every section is a file opened in its own tab.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -80,7 +81,7 @@
             "/images/portfolio-code3.png",
             "/images/portfolio-code2.png"
           ],
-          "syncedCommit": "cd8a39d349603b71ea1f98ce4d9fbd579088bd0a"
+          "syncedCommit": "ec9fd26eea40209b8bcfd0fc674af802a199c019"
         },
         {
           "id": "portfolio-pro",
@@ -92,7 +93,7 @@
           "personCount": 1,
           "link": "/pro",
           "github": "https://github.com/VivicatcHub/Portfolio",
-          "description": "The professional version of my portfolio, designed as a museum retrospective: each project hangs on the wall with its own label (dates, tech, team, with or without AI), experiences are laid out on a chronology, and skills are listed with the number of projects they appear in. It shares the same data as the code version, and was built with the help of AI.",
+          "description": "My professional portfolio, staged as a museum retrospective: every project hangs on the wall with its own label.",
           "stack": {
             "Frontend": ["**React.js**", "HTML", "JavaScript", "**CSS**"],
             "Libraries": ["React Router", "i18next"],
@@ -108,7 +109,7 @@
             "/images/portfolio-pro4.png",
             "/images/portfolio-pro5.png"
           ],
-          "syncedCommit": "cd8a39d349603b71ea1f98ce4d9fbd579088bd0a"
+          "syncedCommit": "ec9fd26eea40209b8bcfd0fc674af802a199c019"
         },
         {
           "id": "idepitech",
@@ -122,7 +123,7 @@
           "company": "Manta",
           "link": "https://idepitech.vercel.app/",
           "github": "https://github.com/Ethanlsbr/IdEpitech",
-          "description": "Development of an IDE fully accessible from the browser, designed for learning programming and building small projects in Python, C and HTML/CSS/JavaScript. Code runs on the user's machine: Python through Pyodide and C through Clang compiled to WebAssembly.\nThe platform offers a learning track of auto-checked exercises, guided projects with their own statement and visualiser, a glossary, a stats page with XP, levels and achievements, a campus events agenda and several themes. A Go backend with a PostgreSQL database saves users' profiles and the themes and avatars they unlock by levelling up and finishing guided projects. It was designed to allow members of the Manta association to organize and run the 'Coding-Clubs' in a simpler, more efficient and more collaborative way.",
+          "description": "An IDE that runs entirely in the browser to learn Python, C and web development, with exercises, guided projects, XP and themes to unlock. Built to run the Manta association's Coding Clubs.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -159,7 +160,7 @@
             "/images/idepitech8.png",
             "/images/idepitech9.png"
           ],
-          "syncedCommit": "41daea60e8bd0b0dbfb632766b95f398c99772b4"
+          "syncedCommit": "280a4ff91c88671d0c427796f93111956deff5b7"
         },
         {
           "id": "hod-showcase",
@@ -171,9 +172,9 @@
           "status": "done",
           "personCount": 1,
           "company": "Heaven of Dice",
-          "link": "https://hod-showcase-site.vercel.app/HOD-showcase-site/",
+          "link": "https://hod-showcase-site.vercel.app/",
           "github": "https://github.com/VivicatcHub/HOD-showcase-site",
-          "description": "Developed a showcase website for the Heaven of Dice association, with automatic data retrieval directly from the association's public Google Drive documents and Google Calendar to simplify updating and sharing information. The website displays the Administrative Council's org chart, an agenda of upcoming events, the list of Epitech XP available to members, a catalog of all Heaven of Dice games, and the association's Magic: The Gathering Commander decks, with their cards fetched from the Scryfall API.",
+          "description": "The Heaven of Dice association's website, fed straight from its Google Drive and Calendar: events, board, game library and Magic decks.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -182,9 +183,8 @@
               "TailwindCSS",
               "TypeScript"
             ],
-            "DevOps": ["CI/CD"],
             "API": ["**Google API**", "Scryfall API"],
-            "Deployment": ["GitHub Pages"],
+            "Deployment": ["Vercel"],
             "AI": ["With AI"],
             "Tools": ["Git", "GitHub"],
             "Documentation": ["Markdown"]
@@ -196,7 +196,7 @@
             "/images/hod-showcase4.png",
             "/images/hod-showcase5.png"
           ],
-          "syncedCommit": "ca4848623966cd41066e82beacc8431b373037d7"
+          "syncedCommit": "4476e412a4e74261015e5c9cbf9fb468becc3f1f"
         },
         {
           "id": "hod-ads",
@@ -210,7 +210,7 @@
           "company": "Heaven of Dice",
           "link": "https://hod-ads.vercel.app/",
           "github": "https://github.com/VivicatcHub/HOD_Ads",
-          "description": "A poster generator for the Heaven of Dice association's events, so that any board member can publish a poster without opening a design tool. Each poster is styled like the lid of a game box from the HOD collection: the color and pattern of one of the 7 club divisions (TCG, Board games, Wargames, Poker...), the HOD phoenix, and a strip with the date or recurrence, times, room and entry fee.\nYou fill in a form, pick a 'Box' or 'Sober' style, a weekly or special edition and optional partner associations, then export the poster in PNG, JPG or PDF for Instagram (post, square, story), screens (Full HD, Discord) or A4 print (portrait or landscape) at 300 dpi, with optional QR codes to the associations' Discord servers. Everything runs in the browser, and the form is remembered between visits.",
+          "description": "A poster generator for Heaven of Dice events: fill in a form and get a poster styled like a game box, ready for Instagram, Discord or print.",
           "stack": {
             "Frontend": [
               "**React.js**",
@@ -243,7 +243,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/GoToProjects",
-          "description": "Development of a Linux tool to automate launching a project's working environment: opening VS Code in the right directory, running the necessary commands, syncing with Git (git pull), as well as any other recurring step in order to simplify and speed up starting a project. Projects are declared in a JSON file, can be listed, and are found by a case-insensitive name.",
+          "description": "A Linux command that opens any project in one word: right folder, VS Code, git pull and the usual startup commands.",
           "stack": {
             "Programming": ["**Python**"],
             "Systems": ["**Bash**"],
@@ -252,7 +252,7 @@
             "AI": ["Without AI"],
             "Documentation": ["Markdown"]
           },
-          "syncedCommit": "2b1768dafff707891d392e93eef96a70a0fdeca6"
+          "syncedCommit": "da50e54b6e0aa369e7a7c6a56d26674893e580d2"
         },
         {
           "id": "soundboardtty",
@@ -264,7 +264,7 @@
           "personCount": 2,
           "collaborators": ["LEROY Léonard"],
           "github": "https://github.com/VivicatcHub/SoundBoardTTY",
-          "description": "Developed a fully terminal-based (TTY) soundboard in C using ncurses, allowing users to browse and play MP3 and WAV sound clips through a keyboard-driven text interface. The project ships with an installer and can be used in two different ways:\n- Directly from the terminal using command-line arguments (add, update, delete or play a sound).\n- Through an interactive ncurses interface with keyboard shortcuts.",
+          "description": "A soundboard that lives in the terminal: browse and play your sounds from an ncurses interface or straight from the command line.",
           "stack": {
             "Programming": ["**C**"],
             "Libraries": ["**ncurses**"],
@@ -290,7 +290,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/SoloLevelingTraining",
-          "description": "Development of a website inspired by the visual universe of the Korean work Solo Leveling, designed to help users track their sports goals and resolutions through an immersive and motivating interface. The site was later redesigned and now offers several themes.",
+          "description": "A workout tracker in the world of Solo Leveling: your fitness goals become quests to level up.",
           "stack": {
             "Frontend": ["HTML", "CSS", "**JavaScript**"],
             "Tools": ["Git", "GitHub"],
@@ -318,7 +318,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/EasyTowerOfGod",
-          "description": "Developed a browser extension for Chrome and Firefox to improve the reading experience of Tower of God on Webtoon by integrating a searchable interface for the series' wiki, allowing readers to access information without interrupting the chapter. It also darkens the background around the reader and remembers the last chapter read, so it can be reopened in one click. This was my first browser extension, and the main goal was to learn how to build one while also making it easier for me to read Tower of God.",
+          "description": "A Chrome and Firefox extension to read Tower of God on Webtoon with the wiki one click away, without leaving the chapter.",
           "stack": {
             "Frontend": ["HTML", "CSS", "**JavaScript**"],
             "Systems": ["Bash"],
@@ -342,7 +342,7 @@
           "link": "https://vivicaty.itch.io/dragonflyman",
           "github": "https://github.com/VivicatcHub/DragonFlyMan",
           "personCount": 1,
-          "description": "My first game jam, based on the theme \"Bug.\" During the weekend, I created my first game in Unity: a small merge game featuring ants and dragonflies.\nThe concept is simple: at the start of each round, you receive a level 1 ant. Then, you choose how to split your insects across three different paths, assigning at least one path and up to all three. Each path can be one of the following:\n- Trap: each insect sent down that path may lose a level.\n- Battle: if the combined level of your insects is lower than the enemy's, they come back wounded. Otherwise, the enemy joins you.\n- Chest: contains a bug. The higher your insects' level, the better your chance of recruiting it.\n\nBetween rounds, you can merge two insects of the same type and level to create a stronger version with a higher level.\nYour goal is to raise the strongest insects possible.\nThe entire project was developed in a single weekend, so I focused on implementing the gameplay rather than polishing the visuals.",
+          "description": "My first game jam (theme: \"Bug\"): a Unity merge game made in one weekend, where you send ants and dragonflies through traps, battles and chests to raise the strongest insects.",
           "stack": {
             "Programming": ["**C#**"],
             "Game Engine": ["**Unity**"],
@@ -367,7 +367,7 @@
           "status": "done",
           "personCount": 1,
           "github": "https://github.com/VivicatcHub/CV",
-          "description": "Created an HTML resume that can be customized by editing a single JSON configuration file. Inspired by an idea from LAFOLIE \"LORAY\" Evan. This ATS-friendly resume can be easily adapted for different applications by simply updating the JSON configuration, where every section can be shown or hidden, and it exports to a one-page A4 PDF.",
+          "description": "An ATS-friendly HTML resume driven by a single JSON file, with one version per field and a one-click PDF export. Idea from LAFOLIE \"LORAY\" Evan.",
           "stack": {
             "Frontend": ["HTML", "CSS", "**JavaScript**"],
             "Tools": ["Git", "GitHub"],
@@ -376,7 +376,276 @@
           },
           "cover": "/images/cv.png",
           "images": ["/images/cv.png", "/images/cv2.png", "/images/cv3.png"],
-          "syncedCommit": "cd9eaacaf0ad8ad7f470912c47ef33d36fdb9669"
+          "syncedCommit": "4d22df260eaa94c1a7b0e1f8a92a06916f3065cd"
+        },
+        {
+          "id": "vividle",
+          "name": "ViviDLE",
+          "cover": "/images/vividle.webp",
+          "dateBegin": "29/11/2026",
+          "status": "in_progress",
+          "personCount": 1,
+          "link": "https://vivi-dle.vercel.app",
+          "github": "https://github.com/VivicatcHub/ViviDLE",
+          "stack": {
+            "Frontend": [
+              "**React.js**",
+              "**TypeScript**",
+              "Vite",
+              "TailwindCSS",
+              "Shadcn"
+            ],
+            "Libraries": ["React Router", "i18next"],
+            "Formats": ["JSON"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": [
+            "/images/vividle.webp",
+            "/images/vividle2.webp",
+            "/images/vividle3.webp",
+            "/images/vividle4.webp"
+          ],
+          "syncedCommit": "c6ea42ddb7aee54861b87a39375ef6f9364069d7",
+          "description": "A daily character-guessing game for Naruto, One Piece and Tower of God. Adding a new universe takes just two JSON files."
+        },
+        {
+          "id": "mcuorder",
+          "name": "Marvel Order",
+          "cover": "/images/mcuorder.png",
+          "icon": "/images/mcuorder-icon.png",
+          "dateBegin": "24/08/2026",
+          "dateEnd": "13/09/2026",
+          "status": "done",
+          "personCount": 1,
+          "link": "https://mcus-order.vercel.app",
+          "github": "https://github.com/VivicatcHub/MCUOrder",
+          "stack": {
+            "Frontend": [
+              "**React.js**",
+              "**TypeScript**",
+              "Vite",
+              "TailwindCSS"
+            ],
+            "API": ["TMDB API"],
+            "Programming": ["Python"],
+            "Formats": ["JSON"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/mcuorder.png", "/images/mcuorder2.png"],
+          "syncedCommit": "c6c42e835e58130a1d73e71596c87d708173f2fc",
+          "description": "Every Marvel film and series on one wall of posters, in release or story order, with filters by character or actor and a watched list."
+        },
+        {
+          "id": "flemmedehost",
+          "name": "Flemme de Host",
+          "cover": "/images/flemmedehost.png",
+          "icon": "/images/flemmedehost-icon.png",
+          "dateBegin": "03/09/2026",
+          "dateEnd": "03/09/2026",
+          "status": "in_progress",
+          "personCount": 1,
+          "link": "https://fdh.lol",
+          "github": "https://github.com/VivicatcHub/FlemmeDeHost",
+          "stack": {
+            "Frontend": ["**Next.js**", "React.js", "JavaScript", "CSS"],
+            "Formats": ["JSON"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/flemmedehost.png", "/images/flemmedehost2.png"],
+          "syncedCommit": "5da4881c5830dc2ee1cc9f7e4c0ea80b24a07fc0",
+          "description": "Too lazy to buy a domain for every project: one page that lists all my hosted projects, searchable and installable as an app."
+        },
+        {
+          "id": "epitechtools",
+          "name": "Epitech Tools",
+          "cover": "/images/epitechtools.png",
+          "dateBegin": "03/09/2026",
+          "dateEnd": "03/09/2026",
+          "status": "done",
+          "personCount": 1,
+          "link": "https://epitech-scrapping.vercel.app",
+          "github": "https://github.com/VivicatcHub/EpitechTools",
+          "stack": {
+            "Frontend": ["HTML", "CSS", "**JavaScript**"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"]
+          },
+          "images": ["/images/epitechtools.png"],
+          "syncedCommit": "6d9cc0581f3b34de3fd76c133f553771fdfc1c8a",
+          "description": "Type an Epitech email to show its QR code full screen, open the student's photo and keep your favorites."
+        },
+        {
+          "id": "otousan-reborn",
+          "name": "Otousan Project Reborn",
+          "cover": "/images/otousan-reborn.png",
+          "dateBegin": "22/07/2026",
+          "dateEnd": "16/08/2026",
+          "status": "done",
+          "personCount": 1,
+          "link": "https://otousanprojectreborn.vercel.app",
+          "github": "https://github.com/VivicatcHub/OtousanProjectReborn",
+          "stack": {
+            "Frontend": ["**React.js**", "JavaScript", "Vite", "TailwindCSS"],
+            "Libraries": ["React Router", "i18next"],
+            "Formats": ["JSON"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/otousan-reborn.png"],
+          "syncedCommit": "d2a6ae484db3d2067c29f004af18bb1f256a16ba",
+          "description": "A colourful website where kids learn vocabulary in several languages through little games."
+        },
+        {
+          "id": "todocharts",
+          "name": "ToDoCharts",
+          "cover": "/images/todocharts.png",
+          "dateBegin": "06/09/2026",
+          "dateEnd": "30/09/2026",
+          "status": "done",
+          "personCount": 1,
+          "link": "https://to-do-charts.vercel.app",
+          "github": "https://github.com/VivicatcHub/ToDoCharts",
+          "stack": {
+            "Frontend": [
+              "**Next.js**",
+              "React.js",
+              "**TypeScript**",
+              "TailwindCSS"
+            ],
+            "API": ["Google API"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/todocharts.png"],
+          "syncedCommit": "a7e91d83decb55e94e5aed362671d4e34d915421",
+          "description": "A habit tracker with a monthly grid, a progress chart and per-habit stats, with an optional Google Drive backup."
+        },
+        {
+          "id": "tek3prevision",
+          "name": "Tek3 Prevision",
+          "cover": "/images/tek3prevision.png",
+          "dateBegin": "13/09/2026",
+          "dateEnd": "13/09/2026",
+          "status": "done",
+          "personCount": 1,
+          "link": "https://tek3-prevision.vercel.app",
+          "github": "https://github.com/VivicatcHub/Tek3Prevision",
+          "stack": {
+            "Frontend": [
+              "**Next.js**",
+              "React.js",
+              "**TypeScript**",
+              "TailwindCSS",
+              "Shadcn"
+            ],
+            "API": ["Google API"],
+            "Deployment": ["Vercel"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/tek3prevision.png"],
+          "syncedCommit": "c7f902e2d51b78a97186950f3bf6056d65c1e4b9",
+          "description": "Plan my Tek3 year at Epitech: a timeline of projects and the credits earned or planned for each roadblock."
+        },
+        {
+          "id": "hod-tournaments",
+          "name": "HOD Tournaments",
+          "icon": "/images/hod-showcase-icon.png",
+          "dateBegin": "30/07/2025",
+          "dateEnd": "31/07/2025",
+          "status": "done",
+          "personCount": 1,
+          "company": "Heaven of Dice",
+          "link": "https://vivicatchub.github.io/HOD_Tournaments/",
+          "github": "https://github.com/VivicatcHub/HOD_Tournaments",
+          "stack": {
+            "Frontend": ["**React.js**", "TypeScript", "TailwindCSS", "CSS"],
+            "API": ["Google API"],
+            "Deployment": ["GitHub Pages"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["Without AI"],
+            "Documentation": ["Markdown"]
+          },
+          "syncedCommit": "959e06a45e697389bdd67c3141fd0e5d6e4695eb",
+          "description": "Live rankings of Heaven of Dice tournaments, pulled from a Google Sheet and refreshed every 30 seconds."
+        },
+        {
+          "id": "oceancode",
+          "name": "OceanCode",
+          "dateBegin": "26/10/2026",
+          "status": "in_progress",
+          "personCount": 1,
+          "github": "https://github.com/VivicatcHub/OceanCode",
+          "stack": {
+            "Programming": [
+              "C",
+              "Rust",
+              "Haskell",
+              "Python",
+              "Go",
+              "OCaml",
+              "Zig",
+              "Elixir",
+              "Ruby",
+              "Common Lisp",
+              "JavaScript"
+            ],
+            "Tools": ["Makefile", "Git", "GitHub"],
+            "AI": ["Without AI"]
+          },
+          "syncedCommit": "cbbcf94f381123f170add44770095a401a9cbe90",
+          "description": "Like a pool, but bigger: small exercises solved in many languages (C, Rust, Haskell, Zig, OCaml...) to explore new ways of programming."
+        },
+        {
+          "id": "readme-help",
+          "name": "README Help",
+          "dateBegin": "07/01/2025",
+          "dateEnd": "29/01/2025",
+          "status": "done",
+          "personCount": 1,
+          "github": "https://github.com/VivicatcHub/readme_help",
+          "stack": {
+            "Documentation": ["**Markdown**", "Technical writing"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["Without AI"]
+          },
+          "syncedCommit": "a5a95c3a0b09cb07ce386d658a97d096d6d365e8",
+          "description": "A guide to writing a great GitHub README, from the basics to the coolest tricks."
+        },
+        {
+          "id": "corewar-learning",
+          "name": "Corewar Learning",
+          "cover": "/images/corewar-learning.png",
+          "dateBegin": "18/05/2026",
+          "dateEnd": "19/05/2026",
+          "status": "done",
+          "personCount": 1,
+          "github": "https://github.com/VivicatcHub/corewar-learning",
+          "stack": {
+            "Programming": ["**Assembly**"],
+            "Systems": ["Linux", "Bash"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["Without AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": ["/images/corewar-learning.png"],
+          "syncedCommit": "0427c8a31dc7518825252ed5f34f0b905ca4b7e5",
+          "description": "Level-based exercises to learn the techniques behind strong Corewar champions, each level checked by a modified VM."
         }
       ]
     },
@@ -394,7 +663,7 @@
           "icon": "/images/epitech-icon.png",
           "github": "https://github.com/VivicatcHub/CorewarBestChampion",
           "images": ["/images/corewar.png", "/images/corewar2.png"],
-          "description": "A project aimed at discovering Assembly by creating your own champions competing in the Corewar project. These champions are then used to compete in the Corewar tournament held every year at Epitech.",
+          "description": "My Corewar champions: small Assembly programs that fight in a shared memory, built for Epitech's yearly Corewar tournament.",
           "stack": {
             "Programming": ["Assembly"],
             "Tools": ["Git", "GitHub"],
@@ -420,7 +689,7 @@
           "icon": "/images/epitech-icon.png",
           "github": "https://github.com/VivicatcHub/42sh",
           "images": ["/images/42sh.png", "/images/42sh2.png"],
-          "description": "Recreation in C of the default Linux Bash shell, implementing its main features such as command execution, redirections, pipes, environment variable and process management, in order to faithfully reproduce the behavior of a Unix shell.",
+          "description": "A Unix shell rebuilt from scratch in C: pipes, redirections, environment variables and process management.",
           "stack": {
             "Programming": [
               "**C**",
@@ -456,7 +725,7 @@
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
               "github": "https://github.com/VivicatcHub/PiscineTek1",
-              "description": "An intensive multi-week onboarding bootcamp introducing Bash and the C language. It involved reimplementing core C standard-library functions such as strlen and strcmp, then tackling more complex Unix binaries like cat and grep, to build a solid grasp of low-level programming.",
+              "description": "A multi-week bootcamp to learn Bash and C, recoding the libc (strlen, strcmp...) then Unix commands like cat and grep.",
               "stack": {
                 "Programming": ["**C**"],
                 "Systems": ["**Bash**", "Linux"],
@@ -484,7 +753,7 @@
               "icon": "/images/epitech-icon.png",
               "github": "https://github.com/VivicatcHub/PiscineTek1",
               "images": ["/images/star.png"],
-              "description": "A short C exercise that draws an ASCII star of a size given as a parameter directly in the terminal.",
+              "description": "A short C exercise that draws an ASCII star of any size in the terminal.",
               "stack": {
                 "Programming": ["**C**"],
                 "Systems": ["Linux"],
@@ -503,7 +772,7 @@
               "personCount": 1,
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
-              "description": "An algorithmic C project that locates the largest island within a 2D ocean grid by exploring and measuring connected land areas.",
+              "description": "An algorithm in C that finds the largest island on a 2D ocean map.",
               "stack": {
                 "Programming": ["**C**"],
                 "Concepts": ["Algorithms"],
@@ -524,7 +793,7 @@
               "collaborators": ["KUBIACZYK Alexandre"],
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A reimplementation of the C printf function, supporting the main format flags (%s, %d, %f, %lld...) and faithfully reproducing its output behaviour.",
+              "description": "printf recoded in C, with its main flags (%s, %d, %f, %lld...).",
               "stack": {
                 "Programming": ["**C**"],
                 "Systems": ["Linux"],
@@ -553,7 +822,7 @@
               "collaborators": ["DE MUIZON Ferréol"],
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A Python library implementing the mathematical computations needed to run a game of Pong, focusing on clean algorithmic foundations.",
+              "description": "A Python library that computes the maths behind a game of Pong.",
               "stack": {
                 "Programming": ["Python"],
                 "Concepts": ["**Algorithms**", "Mathematics"],
@@ -572,7 +841,7 @@
               "collaborators": ["DE MUIZON Ferréol"],
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A Python project applying a range of transformations (rotation and more) to mathematical vectors, exploring linear algebra in practice.",
+              "description": "Linear algebra in practice: a Python tool that rotates, scales and transforms vectors.",
               "stack": {
                 "Programming": ["Python"],
                 "Concepts": ["**Mathematics**"],
@@ -591,7 +860,7 @@
               "collaborators": ["DE MUIZON Ferréol"],
               "company": "1st Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A Python program that consumes values one by one and incrementally computes the arithmetic mean, the harmonic mean and the standard deviation from the current and previous inputs.",
+              "description": "A Python program that updates the mean, harmonic mean and standard deviation of a stream of values as they come in.",
               "stack": {
                 "Programming": ["Python"],
                 "Concepts": ["**Mathematics**"],
@@ -621,7 +890,7 @@
               "collaborators": ["LAFOLIE \"LORAY\" Evan"],
               "company": "2nd Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A simulation of the movement and collisions of a celestial body travelling through space, combining physics, mathematics and performance optimisation.",
+              "description": "A simulation of a celestial body travelling through space and its collisions, mixing physics, maths and optimisation.",
               "stack": {
                 "Programming": ["Python"],
                 "Concepts": ["**Mathematics**", "**Optimization**"],
@@ -641,7 +910,7 @@
               "collaborators": ["LAFOLIE \"LORAY\" Evan"],
               "company": "2nd Year",
               "icon": "/images/epitech-icon.png",
-              "description": "A Python command-line tool that finds the dominant frequencies of a WAV file with a hand-written FFT, and hides text messages in audio on an ultrasonic carrier (22 kHz) on the second channel, blending mathematics and signal processing.",
+              "description": "A Python CLI that finds the dominant frequencies of a WAV file with a hand-written FFT, and hides messages in ultrasound.",
               "stack": {
                 "Programming": ["Python"],
                 "Libraries": ["NumPy"],
@@ -670,7 +939,7 @@
           "personCount": 1,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A fake SQL-style database manager written entirely in C, supporting commands such as ADD, DEL, SORT and DISP to store and manipulate structured records.",
+          "description": "A mini SQL-like database in C, with ADD, DEL, SORT and DISP commands.",
           "stack": {
             "Programming": ["**C**"],
             "Database": ["SQL"],
@@ -691,7 +960,7 @@
           "collaborators": ["LEROY Léonard"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "An implementation of a hash table in C, exploring hashing functions and collision handling to provide fast key/value storage and lookup.",
+          "description": "A hash table in C: hashing functions, collision handling and fast key/value lookups.",
           "stack": {
             "Programming": ["**C**"],
             "Concepts": ["Hash tables"],
@@ -711,7 +980,7 @@
           "important": true,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A recreation of the classic Duck Hunt arcade game in C using the CSFML graphics library, with sprites, animations and shooting mechanics.",
+          "description": "Duck Hunt recreated in C with CSFML.",
           "stack": {
             "Programming": ["**C**"],
             "Libraries": ["**CSFML**"],
@@ -731,7 +1000,7 @@
           "personCount": 1,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A flight and crash simulator focused on optimisation: movement and collision computations are tuned to scale smoothly from 100 to 1,000 and finally 100,000 simultaneous aircraft.",
+          "description": "A flight and crash simulator in C, optimised to go from 100 to 100,000 planes at once.",
           "stack": {
             "Programming": ["**C**"],
             "Libraries": ["CSFML"],
@@ -751,7 +1020,7 @@
           "personCount": 1,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A reimplementation of the Linux `ls` command in C, reproducing its main options for listing and formatting directory contents.",
+          "description": "The `ls` command recoded in C, with its main options.",
           "stack": {
             "Programming": ["**C**"],
             "Systems": ["Linux"],
@@ -771,7 +1040,7 @@
           "personCount": 1,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A reimplementation of the Linux `top` command in C, displaying processes and system resource usage updated in real time.",
+          "description": "The `top` command recoded in C: processes and system usage, live.",
           "stack": {
             "Programming": ["**C**"],
             "Systems": ["Linux"],
@@ -790,7 +1059,7 @@
           "personCount": 1,
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A reimplementation of the Linux `sudo` command in C, handling privilege elevation, permission checks and command execution as another user.",
+          "description": "The `sudo` command recoded in C: permission checks and running commands as another user.",
           "stack": {
             "Programming": ["**C**"],
             "Systems": ["Linux", "Unix"],
@@ -810,7 +1079,7 @@
           "collaborators": ["NGUYEN Charles"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A 3D simulation of a world and its terrain relief, built in C with the CSFML library and optimised to render large landscapes smoothly.",
+          "description": "A 3D world and its terrain, rendered in C with CSFML.",
           "stack": {
             "Programming": ["**C**"],
             "Libraries": ["**CSFML**"],
@@ -831,7 +1100,7 @@
           "collaborators": ["LEROY Léonard"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A C project that finds the shortest path through a weighted graph, applying pathfinding algorithms to maze-like structures.",
+          "description": "A C project that finds the shortest path through a weighted graph.",
           "stack": {
             "Programming": ["**C**"],
             "Concepts": ["Algorithms"],
@@ -852,7 +1121,7 @@
           "collaborators": ["LEROY Léonard"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A compiler, written in C, that turns Epitech's fictional Corewar assembly language into executable bytecode for the Corewar virtual machine.",
+          "description": "An assembler in C that compiles Corewar champions into bytecode for the virtual machine.",
           "stack": {
             "Programming": ["**C**", "**Assembly**"],
             "Systems": ["Linux"],
@@ -872,7 +1141,7 @@
           "collaborators": ["LEROY Léonard"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "An implementation of Epitech's famous Corewar: assembly champions built with Robot Factory are loaded and interpreted inside a shared virtual memory, where they battle each other for survival.",
+          "description": "Epitech's famous Corewar: a virtual machine where Assembly champions fight for survival in a shared memory.",
           "stack": {
             "Programming": ["**C**", "**Assembly**"],
             "Systems": ["Linux"],
@@ -892,7 +1161,7 @@
           "collaborators": ["DE MUIZON Ferréol", "NGUYEN Jan"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A recreation of the legendary Wolfenstein 3D in C with CSFML, using raycasting to render an immersive pseudo-3D world from a simple 2D map.",
+          "description": "Wolfenstein 3D recreated in C with CSFML, using raycasting.",
           "stack": {
             "Programming": ["**C**"],
             "Libraries": ["CSFML"],
@@ -913,7 +1182,7 @@
           "collaborators": ["LEROY Léonard"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A C reimplementation of Python's pandas library, rebuilding data-frame manipulation from scratch as a first step toward data science and AI.",
+          "description": "Python's pandas recoded in C: data frames from scratch, a first step toward data science.",
           "stack": {
             "Programming": ["**C**"],
             "Concepts": ["Algorithms"],
@@ -933,7 +1202,7 @@
           "collaborators": ["LEROY Léonard", "LAFOLIE \"LORAY\" Evan"],
           "company": "1st Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A first full-stack web project: a simple to-do application with its own backend and database, used to discover web development from end to end.",
+          "description": "My first full-stack project: a to-do app with its own backend and database.",
           "stack": {
             "Frontend": ["**Next.js**", "React.js"],
             "Database": ["**SQL**", "MySQL"],
@@ -952,7 +1221,7 @@
           "important": true,
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A multi-week seminar exploring the main programming paradigms: object-oriented, functional and more... through C++, Rust and Haskell, building fluency across very different languages and mindsets.",
+          "description": "A multi-week seminar on programming paradigms (object-oriented, functional...) through C++, Rust and Haskell.",
           "stack": {
             "Programming": ["**C++**", "**Rust**", "**Haskell**", "C"],
             "Concepts": [
@@ -974,7 +1243,7 @@
           "personCount": 1,
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A single-process FTP server written in C following RFC 959, handling many clients at once with poll, with passive (PASV) and active (PORT) data transfers, an anonymous account, and a shell tester for functional tests.",
+          "description": "An FTP server in C following RFC 959, serving many clients at once with poll.",
           "stack": {
             "Programming": ["**C**"],
             "Concepts": ["**Network programming**"],
@@ -998,7 +1267,7 @@
           "collaborators": ["LAFOLIE \"LORAY\" Evan", "NGUYEN Charles"],
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A simplified Microsoft Teams clone running in the terminal: a TCP server written in C and a command-line client written in C++. Users can send private messages, create teams, channels, threads and replies, subscribe to teams and receive live notifications, and all data is saved to JSON files when the server stops.",
+          "description": "Microsoft Teams in the terminal: a C server and a C++ client with teams, channels, threads and live notifications.",
           "stack": {
             "Programming": ["**C**", "**C++**"],
             "Concepts": [
@@ -1027,7 +1296,7 @@
           "collaborators": ["DE MUIZON Ferréol", "LAFOLIE \"LORAY\" Evan"],
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A complete but poorly-architected web project handed over to be cleaned up: refactoring the architecture, fixing scattered bugs, adding functional tests and setting up a CI/CD pipeline. Essentially 'washing' the codebase.",
+          "description": "A messy web project handed over to be \"washed\": refactoring, bug fixes, functional tests and CI/CD.",
           "stack": {
             "Frontend": ["React.js", "JavaScript", "TypeScript"],
             "Concepts": ["Object-Oriented Programming (OOP)"],
@@ -1048,7 +1317,7 @@
           "personCount": 1,
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A concurrent-programming introduction in C that simulates the Gaulish village under Roman attack while Panoramix brews magic potion: each villager is a thread drinking from a shared pot, and the druid is woken up to refill it. Shared state is protected by mutexes and the druid is signalled through a semaphore.",
+          "description": "The Gaulish village in threads: villagers drink from a shared pot and the druid refills it, kept in sync with mutexes and semaphores.",
           "stack": {
             "Programming": ["**C**"],
             "Concepts": ["**Concurrent programming**", "Multithreading"],
@@ -1072,7 +1341,7 @@
           "collaborators": ["LAFOLIE \"LORAY\" Evan"],
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "A concurrent-programming specialisation in C++20 simulating a pizza restaurant: the reception reads orders from the shell and dispatches them to kitchens (child processes) through IPC, each running a pool of cook threads with its own ingredient stock. Kitchens are created when needed and close after 5 seconds without work. As a bonus, a React web reception backed by an Express server drives the program.",
+          "description": "A pizzeria simulation in C++20: kitchens are processes, cooks are threads, and orders travel through IPC.",
           "stack": {
             "Programming": ["**C++**"],
             "Concepts": [
@@ -1110,7 +1379,7 @@
           ],
           "company": "2nd Year",
           "icon": "/images/epitech-icon.png",
-          "description": "An end-of-year project simulating a small tribe-management game inside a shared world, where AI-driven teams gather stones and perform rituals to level up. It is split into three parts:\n- a C++ server that talks to the GUI and the AI over TCP, stores the world state, computes commands, handles flooding and secures actions\n- a raylib GUI offering a readable isometric 2D view and a spectacular 3D view, which can also record and replay games\n- and a Python artificial intelligence that gives orders to our team's players and coordinates them through encoded broadcasts. It was presented to the whole class and their families.",
+          "description": "Our end-of-year project: AI teams compete in a shared world, with a C++ server, a 2D/3D raylib GUI and a Python AI. Presented to the whole class and their families.",
           "stack": {
             "Programming": ["**C++**", "Python"],
             "Libraries": ["Raylib"],
@@ -1149,7 +1418,7 @@
           "cover": "/images/mypgp.png",
           "images": ["/images/mypgp.png"],
           "github": "https://github.com/VivicatcHub/EpiPgp",
-          "description": "A command-line tool that ciphers and deciphers messages with XOR, AES, RSA and two hybrid PGP schemes (RSA + XOR, RSA + AES), all implemented from scratch in C++20, including the big integers needed for RSA key generation. A small local web page lets you try every mode, and a black-box tester compares the program with a Python reference implementation over 589 cases, run by a CI pipeline.",
+          "description": "XOR, AES, RSA and PGP encryption coded from scratch in C++20, big integers included.",
           "stack": {
             "Programming": ["**C++**", "Python"],
             "Concepts": ["**Cryptography**", "Mathematics", "Algorithms"],
@@ -1162,6 +1431,45 @@
             "Documentation": ["Markdown"]
           },
           "syncedCommit": "6d0cf25453d9b39691aa5be9a1c0bf59e0973cf3"
+        },
+        {
+          "id": "geoemploi",
+          "name": "GéoEmploi",
+          "dateBegin": "31/08/2026",
+          "dateEnd": "08/09/2026",
+          "status": "done",
+          "personCount": 4,
+          "collaborators": ["RISS Pierre", "MORAT Léo", "SIMONET Romain"],
+          "company": "3rd Year",
+          "icon": "/images/epitech-icon.png",
+          "cover": "/images/geoemploi.png",
+          "github": "https://github.com/VivicatcHub/EpiSurvivor",
+          "stack": {
+            "Frontend": [
+              "**Next.js**",
+              "React.js",
+              "TypeScript",
+              "TailwindCSS",
+              "Shadcn"
+            ],
+            "Backend": ["**FastAPI**"],
+            "Programming": ["Python"],
+            "Database": ["**PostgreSQL**"],
+            "Libraries": ["Leaflet", "SQLModel", "Alembic"],
+            "API": ["REST"],
+            "DevOps": ["Docker"],
+            "Tools": ["Git", "GitHub"],
+            "AI": ["With AI"],
+            "Documentation": ["Markdown"]
+          },
+          "images": [
+            "/images/geoemploi.png",
+            "/images/geoemploi2.png",
+            "/images/geoemploi3.png",
+            "/images/geoemploi4.png"
+          ],
+          "syncedCommit": "ec4df535dcdc3794aeaa1698ff0cc0207a9dfa98",
+          "description": "A (fictional) public job-search service built around a map of job offers, with separate spaces for job seekers, employers and admins."
         }
       ]
     },
@@ -1178,7 +1486,7 @@
           "personCount": 3,
           "company": "Axiva",
           "link": "https://www.axiva.fr/",
-          "description": "Development of a back-office for the ZFVOD project, as well as participation in its maintenance and evolution. ZFVOD is a Windows application that enables the broadcasting and playback of video content on interactive kiosks in gyms.",
+          "description": "Back-office and maintenance for ZFVOD, a Windows app that plays videos on interactive kiosks in gyms.",
           "stack": {
             "Frontend": [
               "React.js",
